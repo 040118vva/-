@@ -1,0 +1,7 @@
+case_id,encoding_id,visual_unit,channel,source_field,mapping_rule,perceptual_task,evidence_status,confidence,limitations
+VR-001,VE001-01,mission_statement,semantic_text,professional_positioning,opening statement frames candidate identity,identify positioning,source_confirmed,high,full text not transcribed
+VR-001,VE001-02,skills_module,graphic_form,skills,graphics represent skills,scan capability profile,source_confirmed,medium,exact chart type and values unknown
+VR-001,VE001-03,accomplishments_module,graphic_form,accomplishments,graphics represent achievements,identify evidence of impact,source_confirmed,medium,exact metrics and chart type unknown
+VR-001,VE001-04,personality_module,graphic_form,personality,graphics represent personal traits,understand profile,source_confirmed,medium,exact attributes and scale unknown
+VR-001,VE001-05,references_module,semantic_group,references,reference content grouped as a module,assess credibility cues,source_confirmed,medium,exact entries and visual treatment unknown
+VR-001,VE001-06,long_page,spatial_sequence,section_order,vertical scrolling supports sequential browsing,follow modular narrative,source_confirmed,medium,exact module coordinates unavailable
