@@ -35,6 +35,12 @@
 - [PRO-001｜AusVaxSafety疫苗安全监测流程](./05-流程图型-Process/001-AusVaxSafety-How-the-System-Works.md)：01编年型（流程阶段/条件分支）；02流程图型-Process。
 - [PRO-002｜Phifer邮件室流程泳道图](./05-流程图型-Process/002-Phifer-Mail-Room-Process.md)：01编年型（流程活动/角色交接）；02流程图型-Process。
 
+
+- [HY-001｜Adams' Synchronological Chart of Universal History](./15-编年编目复合型-Hybrid/HY-001-Adams-Synchronological-Chart/案例分析.md)：01编年型主导、编目逻辑辅助；国家/文明色带、人物生命线与历史事件同步对照。
+- [HY-002｜OCLC Comparative Timeline — Information Technology & U.S. Library Milestones](./15-编年编目复合型-Hybrid/HY-002-OCLC-Comparative-Timeline/案例分析.md)：01编年型主导、编目逻辑辅助；信息技术与美国图书馆双轨时间目录。
+- [编年编目复合型Hybrid类型定义](./15-编年编目复合型-Hybrid.md)：时间主线与条目目录双重结构、判定边界、视觉编码与制作流程。
+- [Hybrid基础数据集](./15-编年编目复合型-Hybrid/03-基础数据集/README.md)：案例登记、代表性条目转录和视觉编码。
+
 ## 目录原则
 - 01五类主导数据逻辑是唯一基础分类；02标签用于描述表现形式。
 - 案例编号和现有文件夹保持稳定；新结构先建立索引，不批量迁移旧案例。
