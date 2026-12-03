@@ -1,0 +1,11 @@
+case_id,record_id,section,content_type,content_item,raw_value,unit,source_url,transcription_status,confidence,notes
+VR-001,VR001-01,opening,positioning,mission_statement,,,,source_confirmed,high,作者说明顶部设置mission statement；完整原文未在网页文本转录
+VR-001,VR001-02,skills,capability,skills_graphics,,,,source_confirmed,high,作者明确说明以图形呈现技能；具体技能名称与图形未核验
+VR-001,VR001-03,accomplishments,achievement,accomplishment_graphics,,,,source_confirmed,high,作者明确说明以图形呈现成就；指标与数值未知
+VR-001,VR001-04,personality,profile,personality_graphics,,,,source_confirmed,high,作者明确说明以图形呈现个性；具体变量和编码未知
+VR-001,VR001-05,references,credibility,references,,,,source_confirmed,high,作者明确列出references模块；具体条目未知
+VR-001,VR001-06,production,tool,Adobe Illustrator,Adobe Illustrator,,https://lauramarch.com/portfolio-item/visual-resume/,source_confirmed,high,作者明确说明设计工具
+VR-001,VR001-07,production,medium,web_longform,web-oriented long page,,https://lauramarch.com/portfolio-item/visual-resume/,source_confirmed,high,作者说明不受标准纸张尺寸限制
+VR-001,VR001-08,metadata,people_involved,people_involved,1,person,https://lauramarch.com/portfolio-item/visual-resume/,source_confirmed,high,项目页制作元信息；不是简历数据
+VR-001,VR001-09,metadata,working_hours,working_hours,60,hours,https://lauramarch.com/portfolio-item/visual-resume/,source_confirmed,high,项目页制作元信息；不是候选人经历时长
+VR-001,VR001-10,metadata,file_size,file_size,295185,bytes,https://lauramarch.com/portfolio-item/visual-resume/,source_confirmed,high,项目页制作元信息；不是数据变量
