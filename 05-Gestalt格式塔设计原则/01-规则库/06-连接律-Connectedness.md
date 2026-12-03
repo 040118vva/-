@@ -30,6 +30,7 @@
 
 ## 案例
 - [G-CON-001｜Roots of the Industrialized Beef Production in the US：工业化牛肉生产根源系统图](../02-案例库/06-连接律/001-Roots-of-Industrialized-Beef-Production-System-Map.md)
+- [G-CON-002｜Urban Habitat Design / Urban Ecology：系统关系导向 Gigamap](../02-案例库/06-连接律/002-Urban-Habitat-Design-Urban-Ecology-Gigamap.md)
 
 ## 来源
 Palmer & Rock (1994)；Wagemans et al. (2012)。
