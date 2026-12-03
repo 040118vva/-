@@ -106,21 +106,21 @@
 ## 审计后案例反向索引（以矩阵为准）
 
 ### 已确认主标签案例
-- [案例004：Power-Centers-Fortune-500](案例00004-Power-Centers-Fortune-500/案例分析.md)
-- [案例005：南美防御](案例00005-南美防御/案例分析.md)
-- [案例009：Infographic-Elements-Template](案例00009-Infographic-Elements-Template/案例分析.md)
-- [案例011：Spain-Unemployment-Change-Ranked-Bars](案例0011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
-- [案例022：Queen-Stratocaster](案例0022-Queen-Stratocaster/案例分析.md)
+- [案例004-Power-Centers-Fortune-500](案例004-Power-Centers-Fortune-500/案例分析.md)
+- [案例005-南美防御](案例005-南美防御/案例分析.md)
+- [案例009-Infographic-Elements-Template](案例009-Infographic-Elements-Template/案例分析.md)
+- [案例011-Spain-Unemployment-Change-Ranked-Bars](案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
+- [案例022-Queen-Stratocaster](案例022-Queen-Stratocaster/案例分析.md)
 
 ### 已确认辅助标签案例
-- [案例006：Graffiti-Street-Art](案例00006-Graffiti-Street-Art/案例分析.md)
-- [案例008：Average-Daily-Flights](案例00008-Average-Daily-Flights/案例分析.md)
-- [案例012：World-Large-Banks-Market-Funding](案例0012-World-Large-Banks-Market-Funding/案例分析.md)
-- [案例014：Old-World-Language-Families](案例0014-Old-World-Language-Families/案例分析.md)
-- [案例016：La-Rivista-Perfetta](案例0016-La-Rivista-Perfetta/案例分析.md)
-- [案例017：La-TV-Che-Non-Faro-Mai-Piu](案例0017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
-- [案例020：生命演化分支图](案例0020-生命演化分支图/案例分析.md)
-- [案例023：A-World-of-Tastes](案例0023-A-World-of-Tastes/案例分析.md)
+- [案例006-Graffiti-Street-Art](案例006-Graffiti-Street-Art/案例分析.md)
+- [案例008-Average-Daily-Flights](案例008-Average-Daily-Flights/案例分析.md)
+- [案例012-World-Large-Banks-Market-Funding](案例012-World-Large-Banks-Market-Funding/案例分析.md)
+- [案例014-Old-World-Language-Families](案例014-Old-World-Language-Families/案例分析.md)
+- [案例016-La-Rivista-Perfetta](案例016-La-Rivista-Perfetta/案例分析.md)
+- [案例017-La-TV-Che-Non-Faro-Mai-Piu](案例017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
+- [案例020-生命演化分支图](案例020-生命演化分支图/案例分析.md)
+- [案例023-A-World-of-Tastes](案例023-A-World-of-Tastes/案例分析.md)
 
 ### 候选案例（不计入已确认标签）
 - 无
