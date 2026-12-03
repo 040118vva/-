@@ -4,7 +4,7 @@
 照片作为信息主体或重要承载形式；须判断照片是证据、条目主体还是装饰。
 
 ## 案例依据
-- [案例007-Sokak-Bakisi-Streetscape](../案例007-Sokak-Bakisi-Streetscape/案例分析.md)
+- [案例007-Sokak-Bakisi-Streetscape](案例007-Sokak-Bakisi-Streetscape/案例分析.md)
 
 ## 案例图分析记录
 - 案例/来源：待补充
