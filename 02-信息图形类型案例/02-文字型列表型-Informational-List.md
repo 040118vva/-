@@ -56,3 +56,21 @@
 - **案例映射校验：**案例007为照片条目带；案例021为符号图鉴。案例022仅有局部部件清单/型号目录，整图不是纯列表。
 - **矩阵依据：**本页案例归属以[案例—类型交叉索引矩阵](18-案例类型交叉索引矩阵.md)为统一索引；若本页历史案例清单与矩阵不一致，以矩阵的最新核验结果为准，并在下一轮同步修复历史段落。
 - **01/02关系：**本类型只描述02表现特征，不替代01主导数据逻辑判断。案例记录必须分别填写01主类、02主标签和02辅助标签。
+
+## 审计后案例反向索引（以矩阵为准）
+
+### 已确认主标签案例
+- [案例008：Average-Daily-Flights](案例00008-Average-Daily-Flights/案例分析.md)
+- [案例021：Electrical-Electronic-Circuit-Symbols](案例0021-Electrical-Electronic-Circuit-Symbols/案例分析.md)
+- [案例023：A-World-of-Tastes](案例0023-A-World-of-Tastes/案例分析.md)
+
+### 已确认辅助标签案例
+- [案例007：Sokak-Bakisi-Streetscape](案例00007-Sokak-Bakisi-Streetscape/案例分析.md)
+- [案例016：La-Rivista-Perfetta](案例0016-La-Rivista-Perfetta/案例分析.md)
+- [案例017：La-TV-Che-Non-Faro-Mai-Piu](案例0017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
+- [案例022：Queen-Stratocaster](案例0022-Queen-Stratocaster/案例分析.md)
+
+### 候选案例（不计入已确认标签）
+- 无
+
+[返回案例—类型交叉索引矩阵](18-案例类型交叉索引矩阵.md)
