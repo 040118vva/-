@@ -1,0 +1,7 @@
+case_id,visual_unit,field,visual_channel,visible_form,encoding_rule,perceptual_meaning,reader_task,evidence_status,confidence,notes
+G-CR-001,卡片容器,产品/内容实体,Boundary;Background;Container,原图不可访问；候选描述指向卡片共同容器,以共同边界/底色将单个内容实体内部元素归组（待复核）,卡片内部元素被理解为同一实体,判断容器包含哪些元素,候选来源摘要；图面待复核,low,不记录边框形状/颜色/阴影/数量/坐标
+G-CR-001,卡片内部内容,标题/图像/说明/操作字段,Text;Image;Position,内部字段具体构成待图像复核,若处于同一容器则属于该卡片信息单元,共同容器建立字段归属,将内部信息配对到单个实体,待复核,low,不可假设原图一定同时出现所有字段
+G-CR-002,Pinterest看板,主题内容集合,Boundary;Container;Position,文章文字说明Pinterest以boards组织内容,同一看板区域将内容条目归入一个集合,建立主题集合的视觉归属,识别某条内容属于哪个看板,文章文字描述,medium,不推断具体UI边框/颜色/卡片数
+G-CR-002,看板内部内容,内容条目,Position;Containment,文章文字称boards delineate内容集合,看板作为容器，条目属于其内部内容,形成内容集合与成员关系,浏览看板内条目,文章文字描述,medium,嵌入图片未逐像素核验
+G-CR-003,Codility工具区域,工具/任务功能模块,Boundary;Container;Panel,文章图注称Codility in-app screenshot，正文称组织不同工具区域,共同区域将工具功能组织为可识别面板,帮助用户理解功能归属并导航,定位目标工具区域,文章图注与正文,medium,具体面板数/标题/色值/坐标待截图复核
+G-CR-003,面板内部元素,功能内容与控件,Containment;Position;Text,具体控件未从图像直接读取,同一面板内部元素共享功能区域,建立控件与工具模块的归属关系,在面板内寻找对应功能,文章文字描述,low,不补写控件或字段清单
