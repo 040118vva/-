@@ -102,3 +102,27 @@
 - **案例映射校验：**案例004、005、008、009、011、014、022可作为混合表达观察对象；案例010是单一地图图表，不因图例/标签自动列为混合型。
 - **矩阵依据：**本页案例归属以[案例—类型交叉索引矩阵](18-案例类型交叉索引矩阵.md)为统一索引；若本页历史案例清单与矩阵不一致，以矩阵的最新核验结果为准，并在下一轮同步修复历史段落。
 - **01/02关系：**本类型只描述02表现特征，不替代01主导数据逻辑判断。案例记录必须分别填写01主类、02主标签和02辅助标签。
+
+## 审计后案例反向索引（以矩阵为准）
+
+### 已确认主标签案例
+- [案例004：Power-Centers-Fortune-500](案例00004-Power-Centers-Fortune-500/案例分析.md)
+- [案例005：南美防御](案例00005-南美防御/案例分析.md)
+- [案例009：Infographic-Elements-Template](案例00009-Infographic-Elements-Template/案例分析.md)
+- [案例011：Spain-Unemployment-Change-Ranked-Bars](案例0011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
+- [案例022：Queen-Stratocaster](案例0022-Queen-Stratocaster/案例分析.md)
+
+### 已确认辅助标签案例
+- [案例006：Graffiti-Street-Art](案例00006-Graffiti-Street-Art/案例分析.md)
+- [案例008：Average-Daily-Flights](案例00008-Average-Daily-Flights/案例分析.md)
+- [案例012：World-Large-Banks-Market-Funding](案例0012-World-Large-Banks-Market-Funding/案例分析.md)
+- [案例014：Old-World-Language-Families](案例0014-Old-World-Language-Families/案例分析.md)
+- [案例016：La-Rivista-Perfetta](案例0016-La-Rivista-Perfetta/案例分析.md)
+- [案例017：La-TV-Che-Non-Faro-Mai-Piu](案例0017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
+- [案例020：生命演化分支图](案例0020-生命演化分支图/案例分析.md)
+- [案例023：A-World-of-Tastes](案例0023-A-World-of-Tastes/案例分析.md)
+
+### 候选案例（不计入已确认标签）
+- 无
+
+[返回案例—类型交叉索引矩阵](18-案例类型交叉索引矩阵.md)
