@@ -1,0 +1,15 @@
+element,visual_form,encoded_field,information_function,evidence_status,confidence,notes
+main_title,oversized condensed uppercase dark-green typography,topic,establishes topic and visual identity,visible,high,FOOD GROCERIES
+research_question,large bold condensed typography,core_question,frames the survey question,visible,high,Where do Vietnamese buy food groceries?
+radial_primary_chart,large radial sectors or polar bars,store_channel_and_share,high-salience comparison of modern retail channels,visible,high,Do not interpret radial geometry as geographic space
+concentric_arc_scale,curved percentage guides,share_percent,provides radial reference scale,visible,medium,Exact tick alignment should be checked against source artwork
+donut_and_pie_charts,circular segmented charts,respondent_profile_or_channel_mix,compact composition and share summaries,visible,medium,Individual tiny labels may be unreadable
+area_comparison_chart,overlapping green and magenta areas,traditional_vs_modern_trade,compares channel-related measures across categories,visible,medium,Exact x-axis categories and values require high-resolution verification
+horizontal_bars,stacked horizontal bars,store_selection_reasons,compares reasons for store selection,visible,medium,Do not infer unreadable labels or values
+matrix_table,small regular grid of numeric cells,channel_or_segment_comparison,provides compact cross-category comparison,visible,low,Small values and headers need source verification
+dark_green_color,deep green palette,category_contrast_or_series,creates primary category contrast,visible,medium,Exact semantic mapping should follow each chart legend
+magenta_color,saturated pink-magenta palette,category_contrast_or_series,creates secondary category contrast,visible,medium,Exact semantic mapping should follow each chart legend
+food_line_art,decorative fruit_and_vegetable_outlines,none_confirmed,reinforces grocery theme and adds texture,inferred,medium,No evidence that decorative motifs encode quantities
+cream_background,warm pale cream field,canvas,softens contrast and unifies modules,visible,high,Background color
+condensed_display_type,heavy condensed sans serif,heading_hierarchy,creates strong editorial hierarchy,visible,high,Large title and module headings
+asymmetric_two_column_layout,left_dense_analysis_column_right_large_primary_chart,reading_hierarchy,establishes supporting evidence on left and key comparison on right,visible,high,Layout observation
