@@ -3,8 +3,10 @@
 本目录保存Gestalt案例的可转录基础数据与视觉编码记录。
 
 ## 当前数据文件
-- [gestalt_proximity_case_register.csv](./gestalt_proximity_case_register.csv)：案例元数据、来源、作者、平台、证据状态和许可状态。
-- [gestalt_proximity_visual_encoding.csv](./gestalt_proximity_visual_encoding.csv)：视觉单元、字段、视觉通道、编码规则、感知含义与读者任务。
+- [gestalt_proximity_case_register.csv](./gestalt_proximity_case_register.csv)：接近律案例元数据、来源、作者、平台、证据状态和许可状态。
+- [gestalt_proximity_visual_encoding.csv](./gestalt_proximity_visual_encoding.csv)：接近律案例的视觉单元、字段、视觉通道、编码规则、感知含义与读者任务。
+- [gestalt_similarity_case_register.csv](./gestalt_similarity_case_register.csv)：相似律案例元数据、来源、作者、平台、证据状态和许可状态。
+- [gestalt_similarity_visual_encoding.csv](./gestalt_similarity_visual_encoding.csv)：相似律案例的视觉单元、视觉通道、编码规则、感知含义与读者任务。
 
 ## 数据规则
 1. 一列只存一个字段；一个单元格只存一个值。多个标签可用分号分隔，但不得把多个实体拼成一个单元格。
@@ -15,3 +17,4 @@
 6. 图片URL仅作为来源预览；不代表获得再发布、下载或商用许可。
 7. 抽象构成案例若无真实量化数据，不得虚构数字数据集；应记录可辨识的图形单元和关系字段。
 8. 新案例增加时，保持稳定的case_id，并同步更新案例索引与对应CSV。
+9. 相似律数据记录应区分形状、尺寸、颜色、方向、纹理等视觉通道；若存在多个辅助线索，需在备注中注明，避免把接近或对齐作用混记为相似性。
