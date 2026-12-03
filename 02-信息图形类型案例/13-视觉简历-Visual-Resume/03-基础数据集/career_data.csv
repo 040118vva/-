@@ -7,11 +7,11 @@ VR-001,VR001-CAREER-05,references,reference_group,references,,,credibility,provi
 VR-002,VR002-CAREER-01,career_timeline,time_tick,year,2002,year,career_timeline,temporal_axis,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,axis tick only; not a verified job date
 VR-002,VR002-CAREER-02,career_timeline,time_tick,year,2004,year,career_timeline,temporal_axis,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,axis tick only
 VR-002,VR002-CAREER-03,career_timeline,time_tick,year,2005,year,career_timeline,temporal_axis,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,axis tick only
-VR-002,VR002-CAREER-04,career_timeline,time_tick,year,2008,year,career_timeline,temporal_axis,visible_on_image,medium,axis tick only
-VR-002,VR002-CAREER-05,career_timeline,time_tick,year,2010,year,career_timeline,temporal_axis,visible_on_image,medium,axis tick only
-VR-002,VR002-CAREER-06,career_timeline,time_tick,year,2012,year,career_timeline,temporal_axis,visible_on_image,medium,axis tick only
-VR-002,VR002-CAREER-07,career_timeline,time_tick,year,2014,year,career_timeline,temporal_axis,visible_on_image,medium,axis tick only
-VR-002,VR002-CAREER-08,career_timeline,time_tick,year,2015,year,career_timeline,temporal_axis,visible_on_image,medium,axis tick only
+VR-002,VR002-CAREER-04,career_timeline,time_tick,year,2008,year,career_timeline,temporal_axis,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,axis tick only
+VR-002,VR002-CAREER-05,career_timeline,time_tick,year,2010,year,career_timeline,temporal_axis,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,axis tick only
+VR-002,VR002-CAREER-06,career_timeline,time_tick,year,2012,year,career_timeline,temporal_axis,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,axis tick only
+VR-002,VR002-CAREER-07,career_timeline,time_tick,year,2014,year,career_timeline,temporal_axis,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,axis tick only
+VR-002,VR002-CAREER-08,career_timeline,time_tick,year,2015,year,career_timeline,temporal_axis,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,axis tick only
 VR-002,VR002-CAREER-09,industry,industry,Pharma,,,,sector_group,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,industry label visible
 VR-002,VR002-CAREER-10,industry,industry,Consumer Products,,,,sector_group,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,industry label visible
 VR-002,VR002-CAREER-11,industry,industry,Biotech,,,,sector_group,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,industry label visible
