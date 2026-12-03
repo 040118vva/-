@@ -60,15 +60,15 @@
 ## 审计后案例反向索引（以矩阵为准）
 
 ### 已确认主标签案例
-- [案例008：Average-Daily-Flights](案例00008-Average-Daily-Flights/案例分析.md)
-- [案例021：Electrical-Electronic-Circuit-Symbols](案例0021-Electrical-Electronic-Circuit-Symbols/案例分析.md)
-- [案例023：A-World-of-Tastes](案例0023-A-World-of-Tastes/案例分析.md)
+- [案例008-Average-Daily-Flights](案例008-Average-Daily-Flights/案例分析.md)
+- [案例021-Electrical-Electronic-Circuit-Symbols](案例021-Electrical-Electronic-Circuit-Symbols/案例分析.md)
+- [案例023-A-World-of-Tastes](案例023-A-World-of-Tastes/案例分析.md)
 
 ### 已确认辅助标签案例
-- [案例007：Sokak-Bakisi-Streetscape](案例00007-Sokak-Bakisi-Streetscape/案例分析.md)
-- [案例016：La-Rivista-Perfetta](案例0016-La-Rivista-Perfetta/案例分析.md)
-- [案例017：La-TV-Che-Non-Faro-Mai-Piu](案例0017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
-- [案例022：Queen-Stratocaster](案例0022-Queen-Stratocaster/案例分析.md)
+- [案例007-Sokak-Bakisi-Streetscape](案例007-Sokak-Bakisi-Streetscape/案例分析.md)
+- [案例016-La-Rivista-Perfetta](案例016-La-Rivista-Perfetta/案例分析.md)
+- [案例017-La-TV-Che-Non-Faro-Mai-Piu](案例017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
+- [案例022-Queen-Stratocaster](案例022-Queen-Stratocaster/案例分析.md)
 
 ### 候选案例（不计入已确认标签）
 - 无
