@@ -1,0 +1,14 @@
+case_id,unit_id,unit_type,unit_label,observable_attributes,relationship_or_role,evidence_status,notes
+G-CL-001,U01,title,Closure,标题文字/顶部色带,标识教学主题,来源图面描述,精确字号色值未测量
+G-CL-001,U02,text,Principle explanation,原理说明文字,解释知觉补全概念,来源文字描述,原文需以可访问图面复核
+G-CL-001,U03,graphic,Before football,不完整足球轮廓/条纹,提供缺失刺激,教材PDF图面描述,缺口数量和面积未测量
+G-CL-001,U04,graphic,After football,足球整体形象,展示整体识别,教材PDF图面描述,不是实验结果
+G-CL-001,U05,label,Before/After,对照文字标签,建立比较顺序,图面观察,
+G-CL-002,U01,title,Gestalt Principles of Visual Perception,大写标题,标识海报主题,PDF图面观察,
+G-CL-002,U02,module,Proximity,标题与简化图示,并列原则条目,PDF图面观察,非本案例分析主体
+G-CL-002,U03,module,Similarity,标题与简化图示,并列原则条目,PDF图面观察,非本案例分析主体
+G-CL-002,U04,module,Enclosure,标题与简化图示,并列原则条目,PDF图面观察,非本案例分析主体
+G-CL-002,U05,module,Closure,标题与断续圆周点阵,闭合律局部示意,PDF图面观察,
+G-CL-002,U06,module,Continuity,标题与简化图示,并列原则条目,PDF图面观察,非本案例分析主体
+G-CL-002,U07,module,Connection,标题与简化图示,并列原则条目,PDF图面观察,非本案例分析主体
+G-CL-002,U08,graphic,broken circular contour,圆周点/短弧与间隔,通过缺失轮廓触发补全,PDF图面观察,点数/坐标/角度未测量
