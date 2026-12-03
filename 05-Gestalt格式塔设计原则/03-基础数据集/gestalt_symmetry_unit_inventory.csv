@@ -1,0 +1,19 @@
+case_id,unit_id,unit_type,unit_label,observable_attributes,relationship_or_role,evidence_status,notes
+G-SYM-001,U01,title,Order and Symmetry,顶部标题文字/横向标题带,标识教学主题,图面观察,
+G-SYM-001,U02,text,Principle explanation,标题下方说明文字,解释对称与整体知觉,图面观察,
+G-SYM-001,U03,graphic,Before triangle pair,深色与青绿色三角形并置,提供未形成整体对称的比较状态,图面观察,精确位置未测量
+G-SYM-001,U04,graphic,After mirrored triangle,两个三角形沿垂直轴对应,形成一个完整大三角形,图面观察,几何镜像关系直接可见
+G-SYM-001,U05,label,Before,状态标签,标识调整前,图面观察,
+G-SYM-001,U06,label,After,状态标签,标识调整后,图面观察,
+G-SYM-001,U07,background,Light beige background,浅米色背景,提供图底对比,图面观察,精确色值未测量
+G-SYM-002,U01,title,The Demography of the World Population from 1950 to 2100,图表标题,说明人口与时间范围,OWID图面观察,
+G-SYM-002,U02,axis,Central zero axis,中央垂直零轴,分隔男性与女性并建立镜像基准,OWID图面观察,
+G-SYM-002,U03,series,Male age structure,左侧人口轮廓,表达男性人口按年龄分布,OWID页面说明与图面观察,不转录精确数值
+G-SYM-002,U04,series,Female age structure,右侧人口轮廓,表达女性人口按年龄分布,OWID页面说明与图面观察,不转录精确数值
+G-SYM-002,U05,axis,Age axis,年龄刻度与标签,对应左右两侧同一年龄位置,OWID页面说明与图面观察,
+G-SYM-002,U06,axis,Population scale,左右两侧人口刻度,提供共同数量尺度,OWID图面观察,
+G-SYM-002,U07,series,1950 contour,深蓝色历史轮廓,表示1950年人口结构,OWID图注与图面观察,图注说明深蓝代表1950
+G-SYM-002,U08,series,Later-year contours,蓝色/绿色/黄色多年份轮廓,表示后续历史年份及预测时期,OWID图面观察,不补造每个色阶对应年份
+G-SYM-002,U09,label,Year labels,轮廓附近的年份文字,标记相应时间截面,OWID图面观察,可见关键年份标签
+G-SYM-002,U10,source,Data source note,UN WPP 2017 Medium Variant图注,说明底层数据来源,来源图注,
+G-SYM-002,U11,credit,Max Roser credit,图像署名,标明图像作者/署名,来源图注,
