@@ -3,3 +3,8 @@ G-CON-001,E-OBS-01,,,,未核验,未核验,宽幅连续色带,蓝绿色,图面可
 G-CON-001,E-OBS-02,,,,未核验,未核验,宽幅连续色带,红粉色,图面可见但端点待复核,low,只记录存在连接带；不补造起点终点及关系语义
 G-CON-001,E-OBS-03,,,,未核验,未核验,宽幅连续色带,紫色,图面可见但端点待复核,low,只记录存在连接带；不补造起点终点及关系语义
 G-CON-001,E-OBS-04,,,,未核验,未核验,宽幅连续色带,浅蓝色,图面可见但端点待复核,low,只记录存在连接带；不补造起点终点及关系语义
+G-CON-002,R-STR,,,structural relations; hierarchical supra & sub systems,结构及超系统/子系统层级关系,有方向箭头,绿色箭头/连接线,绿色；str; msr; misr,图例转录,high,关系代码全称不在本次数据中展开
+G-CON-002,R-ASSOC,,,associative semantic & thematic relations,语义与主题关联,有方向箭头（依具体线条）,蓝色/青色箭头/连接线,蓝色/青色,图例转录,high,全部代码未清晰转录，留空
+G-CON-002,R-SOC,,,social relations,社会关系,有方向箭头,黄色/橙色箭头/连接线,黄色/橙色；ssr; isr; asr,图例转录,high,关系代码全称不在本次数据中展开
+G-CON-002,R-HARD,,,hard relations; causal relations; flows etc,硬关系、因果关系及流动等,有方向箭头,红色/粉色箭头/连接线,红色/粉色；cr; qcr; fns; ncr; pcr,图例转录,high,关系代码全称不在本次数据中展开
+G-CON-002,R-UNK,,,unclassified visible connectors,未核验,部分带箭头,黑色连接线,黑色,图面可见；语义待核,low,不强行归入四种彩色关系类别
