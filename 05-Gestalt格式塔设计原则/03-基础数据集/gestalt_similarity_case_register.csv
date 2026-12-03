@@ -1,2 +1,4 @@
 case_id,case_title,principle_primary,principle_secondary,application_type,creator,platform,source_url,image_preview_url,pinterest_pin_url,pinterest_publisher,publication_date,design_context,information_unit,grouping_relation,visible_evidence,evidence_status,production_process_status,license_status,notes
 G-SIM-001,"相似律的三种视觉编码：形状、尺寸与颜色",Similarity,"Proximity;Alignment","Gestalt教学型原理说明信息图",,,,,,,"教学型视觉原理说明","几何图形单元","形状相似分组；尺寸相似分组；颜色相似子组","纵向三模块；每模块采用Before/After左右对照；分别演示形状、尺寸、颜色属性","用户上传图像；图面内容可观察；作者与来源未核验","复现流程依据成图推演，非作者公开流程","未核验转载、再发布或商业许可","01五类主导数据逻辑与02标签不适用；仅作为Gestalt原则案例；原图二进制未写入仓库"
+
+G-SIM-002,"历届冠军信息图中的相似性视觉组织",Similarity,"Proximity;Alignment;Repetition","编年型历届冠军信息图",,,,"","","",,"日本漫才比赛历届冠军编年展示","年份、届次、冠军名称、人物肖像","时间顺序为主体；相似视觉属性维持跨年份系列关联","2014—2018年、第10—14届五个模块；重复黄色奖杯徽章、黑白漫画式人物插画、黑黄白配色、粗体大写队名与年份数字","用户上传图像；图面可观察；来源与作者未核验","复现流程依据成图推演，非作者公开流程","未核验转载、再发布或商业许可","01主导逻辑为编年型；Similarity为辅助视觉组织原则；图中14835等数字含义未核验；原图二进制未上传"
