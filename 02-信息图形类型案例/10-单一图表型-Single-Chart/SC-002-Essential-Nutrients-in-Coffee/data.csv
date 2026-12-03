@@ -1,6 +1,6 @@
 case_id,record_id,nutrient_category,percentage,unit,display_order,transcription_status,confidence,value_status,denominator_or_definition,notes
 SC-002,NUT-01,Vitamin B3,2,%,1,transcribed_from_conference_slide,medium,source_value,"not_shown","Percentage as displayed in NHSDC conference slide; denominator not specified"
-SC-002,NUT-02,Manganese & Potassium,3,%,2,transcribed_from_conference_slide,medium,source_value,"not_shown","Label spelling transcribed from slide text; verify against high-resolution original artwork"
+SC-002,NUT-02,Maganese & Potassium,3,%,2,transcribed_from_conference_slide,medium,source_value,"not_shown","Label spelling transcribed from slide text; verify against high-resolution original artwork"
 SC-002,NUT-03,Vitamin B5,6,%,3,transcribed_from_conference_slide,medium,source_value,"not_shown","Percentage as displayed in NHSDC conference slide; denominator not specified"
 SC-002,NUT-04,Riboflavin,6,%,4,transcribed_from_conference_slide,medium,source_value,"not_shown","Percentage as displayed in NHSDC conference slide; denominator not specified"
 SC-002,NUT-05,Unlabeled remainder,83,%,5,derived_from_displayed_values,medium,derived,"not_shown","Calculated as 100-(2+3+6+6); not named in source and must not be relabeled as other nutrients"
