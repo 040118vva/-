@@ -1,0 +1,11 @@
+record_id,object_or_label,visible_amount,unit,amount_role,photo_subject,category_mapping,mapping_status,source,confidence,notes
+PG001-D01,amount_label_01,13.33,EUR,unverified_item_or_total,shopping_cart_and_daily_goods,not_shown,unresolved,PetaPixel image,medium,Visible amount; exact item/category association not confirmed
+PG001-D02,amount_label_02,0.60,EUR,unverified_item_amount,shopping_cart_and_daily_goods,not_shown,unresolved,PetaPixel image,medium,Visible amount; exact item/category association not confirmed
+PG001-D03,amount_label_03,1.00,EUR,unverified_item_amount,shopping_cart_and_daily_goods,not_shown,unresolved,PetaPixel image,medium,Visible amount; exact item/category association not confirmed
+PG001-D04,amount_label_04,0.33,EUR,unverified_item_amount,shopping_cart_and_daily_goods,not_shown,unresolved,PetaPixel image,medium,Visible amount; exact item/category association not confirmed
+PG001-D05,amount_label_05,1.66,EUR,unverified_item_amount,shopping_cart_and_daily_goods,not_shown,unresolved,PetaPixel image,medium,Visible amount; exact item/category association not confirmed
+PG001-D06,amount_label_06,1.50,EUR,unverified_item_amount,shopping_cart_and_daily_goods,not_shown,unresolved,PetaPixel image,medium,Visible amount; exact item/category association not confirmed
+PG001-D07,amount_label_07,7.33,EUR,unverified_item_amount,shopping_cart_and_daily_goods,not_shown,unresolved,PetaPixel image,medium,Visible amount; exact item/category association not confirmed
+PG001-O01,object_01,,,"photo_object",bread_and_baked_goods,food_necessity,qualitative_only,PetaPixel image,medium,Visible object; not linked to a specific amount
+PG001-O02,object_02,,,"photo_object",vegetables_and_fresh_food,food_necessity,qualitative_only,PetaPixel image,medium,Visible object; not linked to a specific amount
+PG001-O03,object_03,,,"photo_object",packaged_food_and_daily_goods,household_necessity,qualitative_only,PetaPixel image,medium,Visible objects; item-level transcription incomplete
