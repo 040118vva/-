@@ -103,3 +103,14 @@
 - G-SYM-002使用UN World Population Prospects 2017（Medium Variant）；本次只转录可观察的视觉结构，不从像素反推人口数值，也不把2017数据版本称为最新预测。
 - 对称结构只表示可比较的对应关系，不代表两侧数值相等；数据差异必须保留。
 - G-SYM-001作者/首发日期与许可状态待核验；G-SYM-002的OWID自制可视化按CC BY署名，底层第三方数据另行遵循来源许可。
+
+
+## 平行律数据集
+- [gestalt_parallelism_case_register.csv](./gestalt_parallelism_case_register.csv)：平行律案例身份、来源、01/02适用性、方向证据和授权状态。
+- [gestalt_parallelism_visual_encoding.csv](./gestalt_parallelism_visual_encoding.csv)：平行律案例的视觉单元、方向/斜率、形状、颜色、间距、感知含义和读者任务。
+- [gestalt_parallelism_unit_inventory.csv](./gestalt_parallelism_unit_inventory.csv)：两例可辨识的条形组、方向组、背景与署名单元。
+- 两例均为抽象教学示意图，没有真实量化数据；CSV记录可观察的视觉单元和关系，不虚构角度、坐标、尺寸、精确条形数量或色值。
+- 平行律的主要证据是多条线状单元之间的共同方向/斜率关系；颜色、形状和接近仅作为辅助线索单独记录。
+- 静态条形的方向只表示朝向，不代表运动、流向或共同命运；需要动态证据才能判断共同运动。
+- 01五类和02现行17项标签对纯Gestalt原理教学示意图记录为“不适用”，不新增伪分类。
+- Lyssna与Maze图像均保留来源链接；个人插画作者、Pinterest Pin与独立许可未核验，图片未复制到仓库。
