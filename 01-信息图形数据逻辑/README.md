@@ -30,27 +30,42 @@
 | 04 | 字母表型（Alphabetical） | 字母、字符、名称音序或明确约定的索引 | [字母表型概念定义](04-字母表型信息图形概念定义.md) |
 | 05 | 地理图形型（Geographical） | 真实空间位置、区域、邻接、距离、路径与空间流 | [地理图形型概念定义](05-地理图形信息图形概念定义.md) |
 
-## 快速判定原则
-
-- **编年型**：时间关系决定主体布局或主要阅读路径。
-- **层级型**：真实的上下位、父子或包含关系决定主体结构。
-- **编目型**：对象/条目集合及其属性是主体，重点在识别、浏览、检索或比较。
-- **字母表型**：明确的字母/字符/音序索引承担主要导航或检索功能。
-- **地理图形型**：真实空间关系是理解数据的必要条件，并决定主体结构。
-
-不要根据单一视觉外观直接分类：圆形不自动等于地理型；树形不自动等于层级型；有地图不自动等于地理型；有文字或网格不自动等于字母表型。
-
 ## 案例校验入口
 
-以下案例用于说明五类逻辑如何在真实作品中应用。案例的主类仍须以案例档案中的图面证据、数据来源和证据等级为准。
+以下为当前案例档案中的主类对应关系。分类证据等级与边界说明见[06-五类主导数据逻辑交叉校验矩阵](06-五类主导数据逻辑交叉校验矩阵.md)，个别案例为暂定或用户确认归类。
 
-- **编年型**：[案例015：Gear Timeline](../02-信息图形类型案例/案例015-Gear-Timeline/案例分析.md)、[案例016：La Rivista Perfetta](../02-信息图形类型案例/案例016-La-Rivista-Perfetta/案例分析.md)、[案例020：生命演化分支图](../02-信息图形类型案例/案例020-生命演化分支图/案例分析.md)
-- **层级型**：[案例014：Old World Language Families](../02-信息图形类型案例/案例014-Old-World-Language-Families/案例分析.md)
-- **编目型**：[案例007：街景建筑编目带](../02-信息图形类型案例/案例007-Sokak-Bakisi-Streetscape/案例分析.md)、[案例009：Infographic Elements](../02-信息图形类型案例/案例009-Infographic-Elements-Template/案例分析.md)、[案例013：政治转推社群网络](../02-信息图形类型案例/案例013-Quebec-Political-Twitter-Network/案例分析.md)、[案例008：圆形布局目的地气泡图](../02-信息图形类型案例/案例008-Average-Daily-Flights/案例分析.md)（暂定主类，空间语义待核验）
-- **字母表型**：[案例021：电路符号名称索引](../02-信息图形类型案例/案例021-Electrical-Electronic-Circuit-Symbols/案例分析.md)、[案例022：Queen ‘Strat’](../02-信息图形类型案例/案例022-Queen-Stratocaster/案例分析.md)、[案例023：A World of Tastes](../02-信息图形类型案例/案例023-A-World-of-Tastes/案例分析.md)
-- **地理图形型**：[案例004：Power Centers of the Fortune 500](../02-信息图形类型案例/案例004-Power-Centers-Fortune-500/案例分析.md)、[案例010：西班牙区域失业率地图](../02-信息图形类型案例/案例010-Spain-Regional-Unemployment-Change/案例分析.md)、[案例011：地图与排序条形双视图](../02-信息图形类型案例/案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
+- **编年型**：
+  [案例006：Graffiti and Street Art](../02-信息图形类型案例/案例006-Graffiti-Street-Art/案例分析.md)、
+  [案例015：Gear Timeline](../02-信息图形类型案例/案例015-Gear-Timeline/案例分析.md)、
+  [案例016：La Rivista Perfetta](../02-信息图形类型案例/案例016-La-Rivista-Perfetta/案例分析.md)、
+  [案例017：La TV Che Non Farò Mai Più](../02-信息图形类型案例/案例017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)、
+  [案例018：Evolution Emerging](../02-信息图形类型案例/案例018-Evolution-Emerging/案例分析.md)、
+  [案例019：地球生命演化时间轴](../02-信息图形类型案例/案例019-地球生命演化时间轴/案例分析.md)、
+  [案例020：生命演化分支图](../02-信息图形类型案例/案例020-生命演化分支图/案例分析.md)。
 
-**地理/编目边界提示：** 案例008已暂定归入编目型；现有档案未提供经核验的地理坐标、距离、方向或航线关系，圆形位置不能直接解释为真实空间布局。若后续来源证明位置/连接具有空间语义，再重新评估是否改判地理图形型。
+- **层级型**：
+  [案例014：Old World Language Families](../02-信息图形类型案例/案例014-Old-World-Language-Families/案例分析.md)；
+  [案例020：生命演化分支图](../02-信息图形类型案例/案例020-生命演化分支图/案例分析.md)的层级/谱系关系为辅助逻辑。
+
+- **编目型**：
+  [案例007：街景建筑编目带](../02-信息图形类型案例/案例007-Sokak-Bakisi-Streetscape/案例分析.md)、
+  [案例008：圆形布局目的地气泡图](../02-信息图形类型案例/案例008-Average-Daily-Flights/案例分析.md)（暂定，空间映射待核验）、
+  [案例009：Infographic Elements](../02-信息图形类型案例/案例009-Infographic-Elements-Template/案例分析.md)、
+  [案例012：World Large Banks Market Funding](../02-信息图形类型案例/案例012-World-Large-Banks-Market-Funding/案例分析.md)、
+  [案例013：政治转推社群网络](../02-信息图形类型案例/案例013-Quebec-Political-Twitter-Network/案例分析.md)。
+
+- **字母表型**：
+  [案例021：电路符号名称索引](../02-信息图形类型案例/案例021-Electrical-Electronic-Circuit-Symbols/案例分析.md)（用户确认，D级）、
+  [案例022：Queen ‘Strat’](../02-信息图形类型案例/案例022-Queen-Stratocaster/案例分析.md)（用户确认，D级）、
+  [案例023：A World of Tastes](../02-信息图形类型案例/案例023-A-World-of-Tastes/案例分析.md)（图面字母序证据）。
+
+- **地理图形型**：
+  [案例004：Power Centers of the Fortune 500](../02-信息图形类型案例/案例004-Power-Centers-Fortune-500/案例分析.md)、
+  [案例005：南美防御](../02-信息图形类型案例/案例005-南美防御/案例分析.md)、
+  [案例010：西班牙区域失业率地图](../02-信息图形类型案例/案例010-Spain-Regional-Unemployment-Change/案例分析.md)、
+  [案例011：地图与排序条形双视图](../02-信息图形类型案例/案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)。
+
+**边界提示：** 案例008当前暂定编目型；案例013暂按编目型—关系网络子标签容纳；案例021、022按用户明确确认归入字母表型。不要把辅助逻辑或02表现标签写成01主类。
 
 ## 与 02 的关系
 
