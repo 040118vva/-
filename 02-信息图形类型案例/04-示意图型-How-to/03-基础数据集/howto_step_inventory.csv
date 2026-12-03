@@ -1,0 +1,16 @@
+case_id,step_no,step_label_or_action,visual_evidence,step_order_status,quantitative_values,time_or_duration,author_process_status
+HTO-001,1,WRITE A BRIEF,人物与文档/书本,explicit,not_shown,not_shown,source_workflow_as_shown
+HTO-001,2,GET TO THE ESSENCE,靶心与箭,explicit,not_shown,not_shown,source_workflow_as_shown
+HTO-001,3,FIND DATA,人物与电脑,explicit,not_shown,not_shown,source_workflow_as_shown
+HTO-001,4,FIND INSIGHTS,展示板与柱状图,explicit,not_shown,not_shown,source_workflow_as_shown
+HTO-001,5,CREATE NARRATIVE,笔记本,explicit,not_shown,not_shown,source_workflow_as_shown
+HTO-001,6,CREATE A LAYOUT,展示板与图表,explicit,not_shown,not_shown,source_workflow_as_shown
+HTO-001,7,ILLUSTRATE,地图或插画册页,explicit,not_shown,not_shown,source_workflow_as_shown
+HTO-001,8,TEST ON DIFFERENT DEVICES,手机,explicit,not_shown,not_shown,source_workflow_as_shown
+HTO-001,9,MAKE IT BEAUTIFUL,台灯与完成的信息图,explicit,not_shown,not_shown,source_workflow_as_shown
+HTO-002,1,设备操作步骤1,咖啡机与手部按键动作,explicit,not_shown,not_shown,action_schematic_only
+HTO-002,2,器具倾倒/咖啡容器操作,咖啡器具与杯,explicit,not_shown,not_shown,action_schematic_only
+HTO-002,3,设备操作步骤3,手部操作咖啡机并有红色提示,explicit,not_shown,not_shown,action_schematic_only
+HTO-002,4,器具/容器动作,咖啡设备与红色方向箭头,explicit,not_shown,not_shown,action_schematic_only
+HTO-002,5,设备与咖啡准备动作,咖啡机/手部/器具,explicit,not_shown,not_shown,action_schematic_only
+HTO-002,6,倒入杯中/完成,咖啡倒入杯中并有蒸汽,explicit,not_shown,not_shown,action_schematic_only
