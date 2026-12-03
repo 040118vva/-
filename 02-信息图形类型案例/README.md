@@ -4,11 +4,16 @@
 
 ## 导航
 - [00 类型标签总览](./00-类型标签总览.md)：现有17项表现标签及边界。
-- [案例索引](./案例索引.md)：案例004—024及PG、SC系列入口。
+- [案例索引](./案例索引.md)：案例004—024及PG、SC、VT、AN、VR系列入口。
 - [案例分析模板](./案例分析模板.md)：统一案例记录结构。
 - [案例入库规则](../案例入库规则.md)：全仓库案例入库和数据记录规则。
 
 ## 最新案例
+- [VR-001｜Laura March — Visual Resume](./13-视觉简历-Visual-Resume/VR-001-Laura-March-Visual-Resume/案例分析.md)：01编目型；02视觉简历；使命陈述、技能、成就、个性与推荐模块。
+- [VR-002｜Nicole — Colorbox Industries Infographic Resumé](./13-视觉简历-Visual-Resume/VR-002-Nicole-Colorbox-Infographic-Resume/案例分析.md)：01编年型；02视觉简历；正面职业时间轴、背面项目—能力矩阵。
+- [视觉简历Visual-Resume类型定义](./13-视觉简历-Visual-Resume.md)：01主类判断、视觉编码、叙事模式、相邻标签边界与制作流程。
+- [视觉简历基础数据集](./13-视觉简历-Visual-Resume/03-基础数据集/README.md)：跨案例登记、履历数据与视觉编码。
+
 - [VT-001｜Pennington Biomedical：Sugar Reduction六个月减糖文字可视化海报](./11-文字可视化-Visualized-Text/VT-001-Pennington-Sugar-Reduction/案例分析.md)：01编年型；02文字可视化-Visualized-Text；字号递减表达定性趋势。
 - [VT-002｜Chicago Typographic Map](./11-文字可视化-Visualized-Text/VT-002-Chicago-Typographic-Map/案例分析.md)：01地理图形型；02文字可视化-Visualized-Text；文字沿真实地理路径/区域构成地图。
 - [文字可视化Visualized-Text类型定义](./11-文字可视化-Visualized-Text.md)：字体属性编码、文字构形、空间化、与词云/文字列表的边界。
@@ -17,7 +22,7 @@
 - [AN-002｜Course of the Trigeminal Nerve](./12-解剖型-Anatomical/AN-002-Course-of-the-Trigeminal-Nerve/案例分析.md)：01层级型；02解剖型-Anatomical；三叉神经三大分支与颅面解剖定位。
 - [解剖型Anatomical类型定义](./12-解剖型-Anatomical.md)：解剖结构判定、与3D/Process/Photo-graphic边界、制作流程和数据规范。
 - [解剖型基础数据集](./12-解剖型-Anatomical/03-基础数据集/README.md)：跨案例登记、解剖结构数据和视觉编码。
-- [SC-001｜One World Trade Center：全球摩天大楼高度排序图](./10-单一图表型-Single-Chart/SC-001-One-World-Trade-Center/案例分析.md)：01编目型；02单一图表型，单一高度排序柱形/轮廓图。
+- [SC-001｜One World Trade Center：全球摩天大楼高度排序图](./10-单一图表型-Single-Chart/SC-001-One-World-Trade-Center/案例分析.md)：01编目型；02单一图表型，单一高度排序图。
 - [SC-002｜Essential Nutrients in Coffee：咖啡营养成分饼图信息图](./10-单一图表型-Single-Chart/SC-002-Essential-Nutrients-in-Coffee/案例分析.md)：01编目型；02单一图表型，饼图＋主题性装饰。
 - [单一图表型Single-Chart类型定义](./10-单一图表型-Single-Chart.md)：类型边界、视觉编码、叙事与制作规范。
 - [SC系列基础数据集](./10-单一图表型-Single-Chart/03-基础数据集/README.md)：跨案例登记、图表数据和视觉编码。

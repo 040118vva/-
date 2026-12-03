@@ -1,0 +1,21 @@
+case_id,record_id,section,content_type,content_item,raw_value,unit,source_url,transcription_status,confidence,notes
+VR-002,VR002-01,career_timeline,year_tick,year,2002,year,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,可见时间轴年份刻度；不将其当作任职起止年
+VR-002,VR002-02,career_timeline,year_tick,year,2004,year,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,可见时间轴年份刻度
+VR-002,VR002-03,career_timeline,year_tick,year,2005,year,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,可见时间轴年份刻度
+VR-002,VR002-04,career_timeline,year_tick,year,2008,year,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,可见时间轴年份刻度
+VR-002,VR002-05,career_timeline,year_tick,year,2010,year,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,可见时间轴年份刻度
+VR-002,VR002-06,career_timeline,year_tick,year,2012,year,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,可见时间轴年份刻度
+VR-002,VR002-07,career_timeline,year_tick,year,2014,year,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,可见时间轴年份刻度
+VR-002,VR002-08,career_timeline,year_tick,year,2015,year,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,可见时间轴年份刻度
+VR-002,VR002-09,industry,industry_group,Pharma,Pharma,,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,行业分类标签可辨识
+VR-002,VR002-10,industry,industry_group,Consumer Products,Consumer Products,,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,行业分类标签可辨识
+VR-002,VR002-11,industry,industry_group,Biotech,Biotech,,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,行业分类标签可辨识
+VR-002,VR002-12,industry,industry_group,Electronics,Electronics,,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,行业分类标签可辨识
+VR-002,VR002-13,industry,industry_group,Auto,Auto,,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,行业分类标签可辨识
+VR-002,VR002-14,industry,industry_group,Industrial products,Industrial products,,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,行业分类标签可辨识
+VR-002,VR002-15,project_matrix,project_label,project_name,,,,not_transcribed,low,小字项目名称不完整辨识；不猜测
+VR-002,VR002-16,project_matrix,role_label,role_name,,,,not_transcribed,low,部分职位文字不完整辨识
+VR-002,VR002-17,project_matrix,column_label,competency_category,,,,not_transcribed,low,矩阵列标题细小且倾斜；不臆造
+VR-002,VR002-18,project_matrix,association_mark,dot_presence,binary project-category association,,https://www.colorboxindustries.com/visual-resum,visible_on_image,medium,圆点表示项目与类别的关联存在；不解释为权重/评分
+VR-002,VR002-19,metadata,employer_color,employer_identity,different color per employer,,https://www.colorboxindustries.com/visual-resum,source_confirmed,high,机构页面明确说明
+VR-002,VR002-20,metadata,role_tint,position_within_employer,tints of same employer color,,https://www.colorboxindustries.com/visual-resum,source_confirmed,high,机构页面明确说明
