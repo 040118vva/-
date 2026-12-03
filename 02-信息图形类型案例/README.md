@@ -13,6 +13,10 @@
 - [VT-002｜Chicago Typographic Map](./11-文字可视化-Visualized-Text/VT-002-Chicago-Typographic-Map/案例分析.md)：01地理图形型；02文字可视化-Visualized-Text；文字沿真实地理路径/区域构成地图。
 - [文字可视化Visualized-Text类型定义](./11-文字可视化-Visualized-Text.md)：字体属性编码、文字构形、空间化、与词云/文字列表的边界。
 - [文字可视化基础数据集](./11-文字可视化-Visualized-Text/03-基础数据集/README.md)：跨案例登记、数据转录和视觉编码。
+- [AN-001｜Surgical Anatomy of the Liver](./12-解剖型-Anatomical/AN-001-Surgical-Anatomy-of-the-Liver/案例分析.md)：01层级型；02解剖型-Anatomical；辅助三维型-3D。
+- [AN-002｜Course of the Trigeminal Nerve](./12-解剖型-Anatomical/AN-002-Course-of-the-Trigeminal-Nerve/案例分析.md)：01层级型；02解剖型-Anatomical；三叉神经三大分支与颅面解剖定位。
+- [解剖型Anatomical类型定义](./12-解剖型-Anatomical.md)：解剖结构判定、与3D/Process/Photo-graphic边界、制作流程和数据规范。
+- [解剖型基础数据集](./12-解剖型-Anatomical/03-基础数据集/README.md)：跨案例登记、解剖结构数据和视觉编码。
 - [SC-001｜One World Trade Center：全球摩天大楼高度排序图](./10-单一图表型-Single-Chart/SC-001-One-World-Trade-Center/案例分析.md)：01编目型；02单一图表型，单一高度排序柱形/轮廓图。
 - [SC-002｜Essential Nutrients in Coffee：咖啡营养成分饼图信息图](./10-单一图表型-Single-Chart/SC-002-Essential-Nutrients-in-Coffee/案例分析.md)：01编目型；02单一图表型，饼图＋主题性装饰。
 - [单一图表型Single-Chart类型定义](./10-单一图表型-Single-Chart.md)：类型边界、视觉编码、叙事与制作规范。
