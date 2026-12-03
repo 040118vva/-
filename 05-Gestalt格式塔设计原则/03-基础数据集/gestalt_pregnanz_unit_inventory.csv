@@ -1,0 +1,11 @@
+case_id,unit_id,unit_name,unit_role,spatial_relation,visual_evidence,semantic_status,quantitative_data_status,notes
+G-PRG-001,PRG001-U01,未排序条形图,Comparison baseline,左侧面板,类别顺序未按金额排序,同一销售类别数据的未排序呈现,金额未逐项转录,"作为对照版本"
+G-PRG-001,PRG001-U02,降序条形图,Primary figure,右侧面板,柱高由高到低排列,销售金额排名,金额未逐项转录,"排序字段为销售金额"
+G-PRG-001,PRG001-U03,类别标签,Data identity,各柱下方,文字标签对应各类别,类别名称,未转录,"避免从低清图像误读"
+G-PRG-001,PRG001-U04,金额刻度,Scale reference,图表纵轴,金额刻度与单位标记,销售金额参照,未转录,"币种与统计口径未另行核实"
+G-PRG-001,PRG001-U05,并列面板,Comparison frame,左右并列,未排序版与降序版同时出现,排序方式对照,不适用,""
+G-PRG-002,PRG002-U01,左侧九根同色条形,Primary figure,左侧面板,绿色条形高度不同,抽象条目高度示意,无真实数值,"不转录精确高度"
+G-PRG-002,PRG002-U02,三组留白,Grouping cue,左侧面板组间,组间留白明显大于组内间距,三组教学示意,无真实数据,"分组语义并未给出"
+G-PRG-002,PRG002-U03,右侧九根多色条形,Comparison baseline,右侧面板,连续相邻且颜色多样,复杂呈现对照,无真实数值,""
+G-PRG-002,PRG002-U04,共同水平基线,Chart structure,两个面板底部,两图共享各自水平基线,条形高度比较基础,无真实数据,"不推断数值轴"
+G-PRG-002,PRG002-U05,左右对照面板,Comparison frame,左右并列,简化分组版与多色连续版并列,简单性原则教学对照,不适用,""
