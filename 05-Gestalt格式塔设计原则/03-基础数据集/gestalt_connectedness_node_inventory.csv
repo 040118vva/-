@@ -1,0 +1,16 @@
+case_id,node_id,node_label,domain,visual_form,position_description,transcription_status,confidence,notes
+G-CON-001,DOM-ECONOMIC,ECONOMIC,经济,领域标题,画布上部偏左,直接转录,high,宏观领域标签
+G-CON-001,DOM-SOCIAL,SOCIAL,社会,领域标题,画布右上,直接转录,high,宏观领域标签
+G-CON-001,DOM-POLITICAL,POLITICAL,政治,领域标题,画布右下,直接转录,high,宏观领域标签
+G-CON-001,DOM-TECHNOLOGICAL,TECHNOLOGICAL,技术,领域标题,画布下部偏左,直接转录,high,宏观领域标签
+G-CON-001,DOM-ENVIRONMENTAL,ENVIRONMENTAL,环境,领域标题,画布左侧,直接转录,high,宏观领域标签
+G-CON-001,N-ECON-01,Capitalist imperative for profit,经济,概念节点,经济领域大型浅蓝节点内,可辨识转录,medium,文本清晰度有限；需原图核验
+G-CON-001,N-ECON-02,Subsidies for fossil fuel and corn,经济,概念节点,经济与社会领域交界附近,暂定转录,low,文字较小；仅作候选转录
+G-CON-001,N-SOC-01,Beef as a symbol of success,社会,概念节点,社会领域上部,可辨识转录,medium,文本清晰度有限
+G-CON-001,N-ENV-01,Exploitation of the environment,环境,概念节点,环境领域左侧大型紫色区域,可辨识转录,medium,文本清晰度有限
+G-CON-001,N-ENV-02,Cheap energy,环境/经济交界附近,概念节点,左下部紫色区域,可辨识转录,medium,领域归属按空间邻近暂定
+G-CON-001,N-ENV-03,Increased land scarcity,环境,概念节点,左侧中上部,可辨识转录,low,需原图核验
+G-CON-001,N-TECH-01,Developments in transportation,技术,概念节点,画布下部偏左,可辨识转录,medium,文本清晰度有限
+G-CON-001,N-TECH-02,Developments in packaging and preservation technology,技术,概念节点,画布下部中央偏左,可辨识转录,low,文本较小；需原图核验
+G-CON-001,N-POL-01,Government fragmentation,政治,概念节点,画布右下,可辨识转录,medium,文本清晰度有限
+G-CON-001,N-SOC-02,Social structure shifts,社会,概念节点,画布右上中部,可辨识转录,medium,文本清晰度有限
