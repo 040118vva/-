@@ -1,24 +1,18 @@
-# Pinterest 检索记录｜ISOTYPE案例发现
+# Pinterest检索与Pin核验记录｜ISOTYPE六案例
 
-研究主题：Otto Neurath / Gerd Arntz / Isotype pictorial statistics。
+本轮按每件作品的英文/德文标题、图册编号、Otto Neurath及Isotype关键词检索Pinterest。
 
-Pinterest站内检索入口：
-- [Otto Neurath Isotype](https://www.pinterest.com/search/pins/?q=Otto%20Neurath%20Isotype)
-- [Gerd Arntz Isotype pictograms](https://www.pinterest.com/search/pins/?q=Gerd%20Arntz%20Isotype%20pictograms)
-- [Gesellschaft und Wirtschaft 1930](https://www.pinterest.com/search/pins/?q=Gesellschaft%20und%20Wirtschaft%201930%20Isotype)
-- [Fighting Tuberculosis Isotype](https://www.pinterest.com/search/pins/?q=Fighting%20Tuberculosis%20Isotype)
+| 案例 | Pinterest站内检索 | 单条Pin URL | Pinterest发布者 | 状态 |
+|---|---|---|---|---|
+| ISO-CASE-0001 汽车存量 | [搜索](https://www.pinterest.com/search/pins/?q=Otto%20Neurath%20Kraftwagenbestand%20der%20Erde) | 未取得 | 未取得 | 待人工核验 |
+| ISO-CASE-0002 铁路发展 | [搜索](https://www.pinterest.com/search/pins/?q=Isotype%20Development%20of%20the%20Railways%201930) | 未取得 | 未取得 | 待人工核验 |
+| ISO-CASE-0003 罗马 | [搜索](https://www.pinterest.com/search/pins/?q=Otto%20Neurath%20Isotype%20Rome%20population%20chart%2070) | 未取得 | 未取得 | 待人工核验 |
+| ISO-CASE-0004 罢工与停工 | [搜索](https://www.pinterest.com/search/pins/?q=Isotype%20Strikes%20and%20Lockouts%20Otto%20Neurath) | 未取得 | 未取得 | 待人工核验 |
+| ISO-CASE-0005 婴儿死亡率与收入 | [搜索](https://www.pinterest.com/search/pins/?q=Isotype%20Infant%20Mortality%20and%20Income%20chart) | 未取得 | 未取得 | 待人工核验 |
+| ISO-CASE-0006 欧洲能源 | [搜索](https://www.pinterest.com/search/pins/?q=Isotype%20Hydro%20electric%20Coal%20Oil%20Energy%20Europe%20chart) | 未取得 | 未取得 | 待人工核验 |
 
-## 检索限制与证据处理
-本轮网页检索工具无法读取Pinterest站内搜索结果页（页面访问返回不可访问），搜索引擎也未返回可验证的单条Pinterest Pin。因此，本次**不能声称已核验5条Pinterest Pin**，也不将Pinterest转述为原始来源。
+## 访问限制
+Pinterest搜索结果页在本轮环境中不可访问，搜索引擎没有返回可确认的单条Pin ID。因此Pin URL、发布者账号和Pin日期均不虚构、不猜测。对应的原始作品预览已改用David Rumsey Historical Map Collection或Isotype Revisited档案链接。
 
-为避免伪造Pinterest链接，案例库先以可追溯的Isotype Revisited、David Rumsey Historical Map Collection、Gerd Arntz Web Archive等原始/专业档案来源建立6个真实案例；每份案例文档均附相应Pinterest站内检索入口，等待人工打开Pinterest后补录具体Pin URL、Pin作者/发布者和访问日期。
-
-## 已选案例
-1. ISO-CASE-0001｜Number of Motor Vehicles on the Earth（图册图56）
-2. ISO-CASE-0002｜Development of the Railways（图册图57）
-3. ISO-CASE-0003｜Rome（图册图70）
-4. ISO-CASE-0004｜Strikes and Lockouts（图册图88）
-5. ISO-CASE-0005｜Infant Mortality and Income（图册图92）
-6. ISO-CASE-0006｜Hydro-electric, Coal and Oil Energy in Europe（图册图51）
-
-Pinterest发现状态：待人工核验Pin级结果；档案来源和作品身份已按专业来源核验。
+## 人工补录
+打开各搜索入口，选中与原作图号、构图和图符单位一致的Pin；复制含/pin/数字ID/的完整URL，记录Pin发布者与访问日期，再与原始档案预览比对。结果填入`数据集/pinterest_pin_register.csv`。Pinterest发布者不是原作作者；不得混写。
