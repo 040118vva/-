@@ -1,0 +1,9 @@
+case_id,visual_unit,visual_channel,data_field,encoding_rule,perceptual_function,evidence_status,confidence,notes
+SC-002,pie sectors,angle and area,percentage,Each sector corresponds to a displayed percentage,Show part-to-whole composition,described_in_source,medium,Denominator and statistical definition are not disclosed
+SC-002,large dark brown sector,hue and area,unlabeled remainder,Large sector represents the remainder of the pie,Establish dominant share,derived_from_displayed_values,medium,83 percent calculated from displayed values; category name unknown
+SC-002,small orange and red-brown sectors,hue and area,nutrient_category,Use distinct warm colors to distinguish nutrient slices,Separate small categories,described_in_source,medium,Exact color values not sampled
+SC-002,percentage labels,numeric text,percentage,Direct labels display 2 percent 3 percent 6 percent and 6 percent,Provide precise values,described_in_source,medium,Percentages as transcribed from slide
+SC-002,leader lines,connection,label-to-sector mapping,Thin lines connect small sectors to labels on the right,Prevent ambiguity for narrow slices,described_in_source,medium,Connection indicates annotation association only
+SC-002,gray circular ring,shape and framing,none,Large ring frames the pie chart,Create a unified infographic focal point,described_in_source,high,Decorative frame; not an additional data series
+SC-002,gray spoon illustration,iconic semantic cue,coffee theme,Place a spoon graphic beside the circular chart,Signal coffee context,described_in_source,high,Decorative or thematic cue; not a data mark
+SC-002,title,text hierarchy,topic,Title identifies essential nutrients in coffee,Establish reading context,described_in_source,high,Does not define denominator

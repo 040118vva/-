@@ -1,0 +1,15 @@
+case_id,visual_unit,visual_channel,data_field,encoding_rule,perceptual_function,evidence_status,confidence,notes
+SC-001,building silhouette,vertical length and position,height,Silhouette height follows common vertical scale,Compare building heights,described_in_source,high,Width is not data
+SC-001,red fill,hue,building category,Same red for all building silhouettes,Group comparison set,described_in_source,high,No magnitude meaning
+SC-001,axis and grid,position and reference marks,height,0 to 900 m with 100 m intervals,Provide common baseline,described_in_source,high,Scale transcribed from guide
+SC-001,height callout,numeric text,height,Display exact height in metres,Confirm exact value,described_in_source,high,Direct labels
+SC-001,city and flag,text and icon,city,Pair city label and flag with building,Add geographic context,described_in_source,medium_high,Not map encoding
+SC-001,completion year,text,completion_year,Display as secondary attribute,Add context,described_in_source,medium_high,Not primary ordering axis
+SC-001,leader line,connection,annotation target,Connect callout to corresponding building,Reduce ambiguity,described_in_source,high,Annotation only
+SC-002,pie sectors,angle and area,percentage,Each sector encodes a displayed percentage,Show composition,described_in_source,medium,Denominator unknown
+SC-002,large dark brown sector,hue and area,unlabeled remainder,Large sector represents remaining share,Establish dominant share,derived_from_displayed_values,medium,83 percent calculated; category name unknown
+SC-002,small warm-color sectors,hue and area,nutrient category,Distinct warm hues distinguish nutrient slices,Separate categories,described_in_source,medium,Exact color values not sampled
+SC-002,percentage labels,numeric text,percentage,Display values 2 3 6 and 6 percent,Provide precise values,described_in_source,medium,Source slide transcription
+SC-002,leader lines,connection,label-to-sector mapping,Connect narrow slices to external labels,Prevent label ambiguity,described_in_source,medium,Annotation only
+SC-002,gray circular ring,shape and framing,none,Frame the pie chart,Create focal point,described_in_source,high,Decorative frame not data
+SC-002,spoon illustration,iconic semantic cue,coffee context,Add spoon graphic next to chart,Signal topic,described_in_source,high,Decorative/thematic cue

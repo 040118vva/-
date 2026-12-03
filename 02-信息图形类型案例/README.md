@@ -4,15 +4,17 @@
 
 ## 导航
 - [00 类型标签总览](./00-类型标签总览.md)：现有17项表现标签及边界。
-- [案例索引](./案例索引.md)：案例004—024及PG系列入口。
+- [案例索引](./案例索引.md)：案例004—024及PG、SC系列入口。
 - [案例分析模板](./案例分析模板.md)：统一案例记录结构。
 - [案例入库规则](../案例入库规则.md)：全仓库案例入库和数据记录规则。
 
 ## 最新案例
-- [案例024｜FOOD GROCERIES](./案例024-Food-Groceries-Vietnam/案例分析.md)：01编目型；02混合型主标签、比较型辅助标签；附渠道数据、受访者画像和视觉编码CSV。
-- [PG-001｜Caritas Kontaktladen日常救助预算摄影信息图](./08-图片式-Photo-graphic/PG-001-Caritas-Daily-Welfare-Budget/案例分析.md)：01编目型；02图片式-Photo-graphic；实物摆拍与预算金额结合。
-- [PG-002｜Infographics in Context：Refugees and Immigrants](./08-图片式-Photo-graphic/PG-002-Infographics-in-Context-Headscarf/案例分析.md)：01编目型；02图片式-Photo-graphic；人物肖像、服饰隐喻与民意调查比例结合。
-- [图片式Photo-graphic类型定义](./08-图片式-Photo-graphic.md)：类型判定、摄影编码、叙事与制作规则。
+- [SC-001｜One World Trade Center：全球摩天大楼高度排序图](./10-单一图表型-Single-Chart/SC-001-One-World-Trade-Center/案例分析.md)：01编目型；02单一图表型，单一高度排序柱形/轮廓图。
+- [SC-002｜Essential Nutrients in Coffee：咖啡营养成分饼图信息图](./10-单一图表型-Single-Chart/SC-002-Essential-Nutrients-in-Coffee/案例分析.md)：01编目型；02单一图表型，饼图＋主题性装饰。
+- [单一图表型Single-Chart类型定义](./10-单一图表型-Single-Chart.md)：类型边界、视觉编码、叙事与制作规范。
+- [SC系列基础数据集](./10-单一图表型-Single-Chart/03-基础数据集/README.md)：跨案例登记、图表数据和视觉编码。
+- [PG-001｜Caritas Kontaktladen日常救助预算摄影信息图](./08-图片式-Photo-graphic/PG-001-Caritas-Daily-Welfare-Budget/案例分析.md)：01编目型；02图片式-Photo-graphic。
+- [PG-002｜Infographics in Context：Refugees and Immigrants](./08-图片式-Photo-graphic/PG-002-Infographics-in-Context-Headscarf/案例分析.md)：01编目型；02图片式-Photo-graphic。
 - [PRO-001｜AusVaxSafety疫苗安全监测流程](./05-流程图型-Process/001-AusVaxSafety-How-the-System-Works.md)：01编年型（流程阶段/条件分支）；02流程图型-Process。
 - [PRO-002｜Phifer邮件室流程泳道图](./05-流程图型-Process/002-Phifer-Mail-Room-Process.md)：01编年型（流程活动/角色交接）；02流程图型-Process。
 
@@ -20,5 +22,6 @@
 - 01五类主导数据逻辑是唯一基础分类；02标签用于描述表现形式。
 - 案例编号和现有文件夹保持稳定；新结构先建立索引，不批量迁移旧案例。
 - 每个案例尽可能保存基础数据CSV和视觉编码CSV；复杂关系按需拆分节点表、边表和关联表。
-- 结论区分图面可见、来源明确、合理推断和待核实；不可读字段留空。
+- 结论区分图面可见、来源明确、合理推断和待核实；不可读字段留空，不猜。
 - ISOTYPE属于03独立专项。若某个02案例与ISOTYPE相关，只作交叉引用，不将ISOTYPE作为新增标签。
+- 单一图表型强调一个主图表承担核心数据表达；标题、图例、注释、主题图标或装饰不自动构成第二图表。若多个独立图表回答不同数据问题，应复核混合型标签。

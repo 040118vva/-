@@ -1,0 +1,9 @@
+case_id,rank,building,city,height,height_unit,completion_year,source_label,transcription_status,confidence,notes
+SC-001,1,Burj Khalifa,Dubai,828,m,2010,Emporis as credited in Visme guide,transcribed_from_guide,medium_high,"Height and year as transcribed from Visme guide p.23; underlying Emporis snapshot not independently verified"
+SC-001,2,Shanghai Tower,Shanghai,632,m,2014,Emporis as credited in Visme guide,transcribed_from_guide,medium_high,"Height and year as transcribed from Visme guide p.23; underlying Emporis snapshot not independently verified"
+SC-001,3,Makkah Clock Royal Tower,Makkah,601,m,2012,Emporis as credited in Visme guide,transcribed_from_guide,medium_high,"Height and year as transcribed from Visme guide p.23; underlying Emporis snapshot not independently verified"
+SC-001,4,One World Trade Center,New York,541,m,2014,Emporis as credited in Visme guide,transcribed_from_guide,medium_high,"Rank highlighted by chart title; height and year as transcribed from Visme guide p.23"
+SC-001,5,Taipei 101,Taipei,509,m,2004,Emporis as credited in Visme guide,transcribed_from_guide,medium_high,"Height and year as transcribed from Visme guide p.23; underlying Emporis snapshot not independently verified"
+SC-001,6,Shanghai World Financial Center,Shanghai,492,m,2008,Emporis as credited in Visme guide,transcribed_from_guide,medium_high,"Height and year as transcribed from Visme guide p.23; underlying Emporis snapshot not independently verified"
+SC-001,7,International Commerce Centre,Hong Kong,484,m,2010,Emporis as credited in Visme guide,transcribed_from_guide,medium_high,"Height and year as transcribed from Visme guide p.23; underlying Emporis snapshot not independently verified"
+SC-001,8,Petronas Towers,Kuala Lumpur,452,m,1998,Emporis as credited in Visme guide,transcribed_from_guide,medium_high,"Height and year as transcribed from Visme guide p.23; underlying Emporis snapshot not independently verified"

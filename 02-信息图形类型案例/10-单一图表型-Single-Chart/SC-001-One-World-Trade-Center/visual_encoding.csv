@@ -1,0 +1,10 @@
+case_id,visual_unit,visual_channel,data_field,encoding_rule,perceptual_function,evidence_status,confidence,notes
+SC-001,building silhouette,vertical length and position,height,Silhouette height follows a common vertical scale from 0 to 900 m,Compare building heights,described_in_source,high,Silhouette width and architectural details are not data channels
+SC-001,red fill,hue,building category,Same red fill is used for all building silhouettes,Group entries into one comparable set,described_in_source,high,No numeric or country meaning assigned to red
+SC-001,axis and grid,position and reference marks,height,Vertical axis from 0 to 900 m with 100 m intervals,Provide common comparison baseline,described_in_source,high,Use the stated scale rather than pixel estimation
+SC-001,height callout,text and numeric label,height,Directly display height in metres,Provide exact value,described_in_source,high,Unit m
+SC-001,building name,text,building identity,Label beneath each silhouette,Identify each entity,described_in_source,high,Names transcribed from guide
+SC-001,city and flag,text and icon,city,Place city name and flag with each building,Provide geographic context,described_in_source,medium_high,Not a geographic map encoding
+SC-001,completion year,text,completion_year,Display year as a secondary attribute,Add contextual information,described_in_source,medium_high,Year does not determine the chart order
+SC-001,leader line,connection,annotation-to-building mapping,Black connector line links callout to its building,Prevent label ambiguity,described_in_source,high,Connection is annotation only
+SC-001,headline,textual hierarchy,rank claim,Headline highlights One World Trade Center as fourth tallest,Frame the main takeaway,described_in_source,high,Ranking is bounded by source dataset and time
