@@ -7,6 +7,7 @@
 - [案例004-Power-Centers-Fortune-500](案例004-Power-Centers-Fortune-500/案例分析.md)
 - [案例005-南美防御](案例005-南美防御/案例分析.md)
 - [案例010-Spain-Regional-Unemployment-Change](案例010-Spain-Regional-Unemployment-Change/案例分析.md)
+- [案例011-Spain-Unemployment-Change-Ranked-Bars](案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
 
 ## 案例图分析记录
 - 案例/来源：待补充
