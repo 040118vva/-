@@ -60,16 +60,16 @@
 ## 审计后案例反向索引（以矩阵为准）
 
 ### 已确认主标签案例
-- [008 Average Daily Flights](008-Average-Daily-Flights/案例分析.md)
-- [021 Electrical Electronic Circuit Symbols](021-Electrical-Electronic-Circuit-Symbols/案例分析.md)
-- [023 A World of Tastes](023-A-World-of-Tastes/案例分析.md)
+- [008 Average Daily Flights](案例008-Average-Daily-Flights/案例分析.md)
+- [021 Electrical Electronic Circuit Symbols](案例021-Electrical-Electronic-Circuit-Symbols/案例分析.md)
+- [023 A World of Tastes](案例023-A-World-of-Tastes/案例分析.md)
 
 ### 已确认辅助标签案例
-- [007 Sokak Bakisi Streetscape](007-Sokak-Bakisi-Streetscape/案例分析.md)
-- [012 World Large Banks Market Funding](012-World-Large-Banks-Market-Funding/案例分析.md)
-- [016 La Rivista Perfetta](016-La-Rivista-Perfetta/案例分析.md)
-- [017 La TV Che Non Faro Mai Piu](017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
-- [022 Queen Stratocaster](022-Queen-Stratocaster/案例分析.md)
+- [007 Sokak Bakisi Streetscape](案例007-Sokak-Bakisi-Streetscape/案例分析.md)
+- [012 World Large Banks Market Funding](案例012-World-Large-Banks-Market-Funding/案例分析.md)
+- [016 La Rivista Perfetta](案例016-La-Rivista-Perfetta/案例分析.md)
+- [017 La TV Che Non Faro Mai Piu](案例017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
+- [022 Queen Stratocaster](案例022-Queen-Stratocaster/案例分析.md)
 
 ### 候选案例（不计入已确认标签）
 - 无
