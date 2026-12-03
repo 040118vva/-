@@ -108,20 +108,20 @@
 ## 审计后案例反向索引（以矩阵为准）
 
 ### 已确认主标签案例
-- [004 Power Centers Fortune 500](004-Power-Centers-Fortune-500/案例分析.md)
-- [005 南美防御](005-南美防御/案例分析.md)
-- [009 Infographic Elements Template](009-Infographic-Elements-Template/案例分析.md)
-- [011 Spain Unemployment Change Ranked Bars](011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
-- [022 Queen Stratocaster](022-Queen-Stratocaster/案例分析.md)
+- [004 Power Centers Fortune 500](案例004-Power-Centers-Fortune-500/案例分析.md)
+- [005 南美防御](案例005-南美防御/案例分析.md)
+- [009 Infographic Elements Template](案例009-Infographic-Elements-Template/案例分析.md)
+- [011 Spain Unemployment Change Ranked Bars](案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
+- [022 Queen Stratocaster](案例022-Queen-Stratocaster/案例分析.md)
 
 ### 已确认辅助标签案例
-- [006 Graffiti Street Art](006-Graffiti-Street-Art/案例分析.md)
-- [008 Average Daily Flights](008-Average-Daily-Flights/案例分析.md)
-- [014 Old World Language Families](014-Old-World-Language-Families/案例分析.md)
-- [016 La Rivista Perfetta](016-La-Rivista-Perfetta/案例分析.md)
-- [017 La TV Che Non Faro Mai Piu](017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
-- [019 地球生命演化时间轴](019-地球生命演化时间轴/案例分析.md)
-- [023 A World of Tastes](023-A-World-of-Tastes/案例分析.md)
+- [006 Graffiti Street Art](案例006-Graffiti-Street-Art/案例分析.md)
+- [008 Average Daily Flights](案例008-Average-Daily-Flights/案例分析.md)
+- [014 Old World Language Families](案例014-Old-World-Language-Families/案例分析.md)
+- [016 La Rivista Perfetta](案例016-La-Rivista-Perfetta/案例分析.md)
+- [017 La TV Che Non Faro Mai Piu](案例017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
+- [019 地球生命演化时间轴](案例019-地球生命演化时间轴/案例分析.md)
+- [023 A World of Tastes](案例023-A-World-of-Tastes/案例分析.md)
 
 ### 候选案例（不计入已确认标签）
 - 无
