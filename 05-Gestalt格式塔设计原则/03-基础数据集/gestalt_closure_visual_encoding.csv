@@ -1,0 +1,11 @@
+case_id,visual_unit,field,visual_channel,visible_form,encoding_rule,perceptual_meaning,reader_task,evidence_status,confidence,notes
+G-CL-001,标题带,原则名称,Typography;Color;Position,"青绿色顶部横带内标注Closure","以高对比标题带标识当前原理","建立教学主题","识别闭合律主题","图面描述可核验",medium,"精确色值未测量"
+G-CL-001,原理说明,闭合定义,Typography;Position,"中部短句解释补足缺失信息","用文字命名视觉现象","将图像现象与概念绑定","理解规则含义","来源文字描述",high,"不作为闭合的唯一证据"
+G-CL-001,Before足球,足球轮廓/条纹,Shape;Contour;Gap;Color,"足球图形部分轮廓或条纹不完整","保留典型形状线索并留下缺口","局部缺失仍可能被识别为整体足球","观察不完整刺激","教材PDF图面描述",medium,"不转录缺口数量/面积"
+G-CL-001,After足球,整体对象识别,Shape;Contour;Color,"并列展示更易识别的足球整体","通过关键轮廓与图案线索强化整体识别","观看者完成缺失部分的心理补全","比较前后识别状态","教材PDF图面描述",medium,"Before/After不是实验结果数据"
+G-CL-001,对照标签,状态区分,Typography;Position,"Before与After左右并列","重复标签与并列位置建立比较阅读","帮助理解示例差异","从Before读到After","图面观察/来源描述",high,"不推断参与者真实反应"
+G-CL-002,海报标题,主题,Typography;Position,"GESTALT PRINCIPLES OF VISUAL PERCEPTION","大写标题置于顶部","说明整体海报主题","识别教学内容","PDF图面观察",high,""
+G-CL-002,六原则网格,原则条目,Layout;Alignment;Proximity,"六个模块按3列×2行排列","重复模块模板组织并列条目","形成编目式信息结构","浏览和比较六项原则","PDF图面观察",high,"01编目型的依据"
+G-CL-002,Closure标题,原则标签,Typography;Position,"模块标题Closure","标签与示意图相邻","明确当前图形所解释的原则","识别闭合模块","PDF图面观察",high,""
+G-CL-002,断续圆周点阵,圆形轮廓,Shape;Position;Gap;Contrast,"黑色点/短弧沿圆周分布，部分位置留空","以离散片段暗示缺失的圆周边界","知觉将分段线索补全为完整圆形","从局部点/弧识别完整圆","PDF图面观察",high,"不估算精确点数、坐标或角度"
+G-CL-002,浅色背景,图底关系,Value;Contrast,"深色点/短弧置于浅色背景","保持前景与背景明度差","提高轮廓线索可辨识性","分离图形与背景","PDF图面观察",high,"辅助原则，不是闭合本身"
