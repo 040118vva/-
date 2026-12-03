@@ -1,0 +1,10 @@
+case_id,symbol_id,concept_label,visual_description,symbol_unit,evidence_status,confidence,notes
+ISO-CASE-0001,CAR,motor_vehicle,stylized automobile pictogram,2500000 vehicles,source_verified,high,Chart 56
+ISO-CASE-0002,RAIL_SEGMENT,railway_length,segment pictogram,50000 km rail track,source_verified,high,Chart 57
+ISO-CASE-0003,PERSON,inhabitant,human figure pictogram,100000 inhabitants,source_verified,high,Chart 70 Rome
+ISO-CASE-0004,FIST,workdays_lost,fist pictogram,10000000 workdays lost,source_verified,high,Chart 88
+ISO-CASE-0005,COFFIN,infant_mortality,coffin pictogram,1 death per 10 births before age one,source_verified,high,Chart 92
+ISO-CASE-0005,CIRCLE,annual_income,circle pictogram,100 marks annual income per inhabitant,source_verified,high,Chart 92; 1929 income measure
+ISO-CASE-0006,COAL_BRICK,coal_energy,burning coal brick pictogram,10000000000 kWh per year,source_verified,high,Chart 51
+ISO-CASE-0006,OIL_CAN,oil_energy,burning oil can pictogram,10000000000 kWh per year,source_verified,high,Chart 51
+ISO-CASE-0006,HYDRO_SPIRAL_LIGHTNING,hydroelectric_energy,blue spiral with red lightning pictogram,10000000000 kWh per year,source_verified,high,Chart 51
