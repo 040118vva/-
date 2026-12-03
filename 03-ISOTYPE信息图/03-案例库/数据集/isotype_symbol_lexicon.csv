@@ -1,0 +1,13 @@
+case_id,symbol_id,concept_label,visual_description,symbol_unit,visual_role,evidence_status,confidence,notes
+ISO-CASE-0001,CAR,motor_vehicle,standardized automobile pictogram,2500000 vehicles per car,quantitative count,archive_verified,high,Chart 56; USA and rest-of-world grouping
+ISO-CASE-0002,RAIL_SEGMENT,railway_mileage,rail-track segment pictogram,50000 kilometres per segment,quantitative count,archive_verified,high,Chart 57; regional allocation
+ISO-CASE-0002,LOCOMOTIVE,locomotive_technology,black locomotive silhouettes,no quantitative unit,chronological marker,archive_verified,high,Milestone years 1825 1851 1881 1901 1913 1926
+ISO-CASE-0003,PERSON,inhabitant,human figure pictogram,100000 inhabitants per figure,quantitative count,archive_verified,high,Chart 70; population comparison
+ISO-CASE-0003,MAP_MARKER,urban_feature,colour-coded lines and marks,no quantitative unit,categorical spatial code,archive_verified,medium,Legend identifies buildings walls aqueducts railways streets squares and water
+ISO-CASE-0004,FIST,lost_workdays,red raised-fist pictogram,10000000 lost workdays per fist,quantitative count,archive_verified,high,Chart 88
+ISO-CASE-0005,COFFIN,infant_mortality,red coffin pictogram,one infant death per ten births,quantitative rate symbol,archive_verified,high,Chart 92
+ISO-CASE-0005,CIRCLE,annual_income,black circle pictogram,100 marks annual income per inhabitant,quantitative count,archive_verified,high,1929 income measure
+ISO-CASE-0006,COAL_BRICK,coal_energy,burning coal brick pictogram,10000000000 kWh per year per pictogram,energy category and quantity,archive_verified,high,Chart 51
+ISO-CASE-0006,OIL_CAN,oil_energy,burning oil can pictogram,10000000000 kWh per year per pictogram,energy category and quantity,archive_verified,high,Chart 51
+ISO-CASE-0006,HYDRO_SPIRAL_LIGHTNING,hydroelectric_energy,blue spiral with red lightning pictogram,10000000000 kWh per year per pictogram,energy category and quantity,archive_verified,high,Chart 51
+ISO-CASE-0006,HYDRO_WAVE,unused_hydropower,blue wave pictogram,no current-use quantity specified,potential resource marker,archive_verified,high,Chart 51

@@ -1,0 +1,8 @@
+record_id,profile_dimension,category_label_original,category_normalized,value,unit,denominator,year,transcription_status,evidence_status,confidence,source,notes
+1,gender,FEMALE,Female,100,percent,unknown,unknown,visible_label,visible_transcription,high,user_uploaded_image,"标题标示 FEMALE (100%)"
+2,city,HCM,Ho Chi Minh City,50,percent,unknown,unknown,visible_chart_label,visible_transcription,medium,user_uploaded_image,"城市圆图标签与数值可辨；分母待核验"
+3,city,HAN NOI,Hanoi,50,percent,unknown,unknown,visible_chart_label,visible_transcription,medium,user_uploaded_image,"城市圆图标签与数值可辨；分母待核验"
+4,age,20s,20s,29,percent,unknown,unknown,visible_chart_label,visible_transcription,medium,user_uploaded_image,"年龄圆图标签与数值可辨；需高清原图复核"
+5,age,30s,30s,36,percent,unknown,unknown,visible_chart_label,visible_transcription,medium,user_uploaded_image,"年龄圆图标签与数值可辨；需高清原图复核"
+6,age,40s,40s,35,percent,unknown,unknown,visible_chart_label,visible_transcription,medium,user_uploaded_image,"年龄圆图标签与数值可辨；需高清原图复核"
+7,cooking_frequency,,,,,,unknown,unknown,unreadable,verify,low,user_uploaded_image,"小型圆图文字与数值无法可靠完整转录，留空待核实"
