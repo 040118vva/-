@@ -1,0 +1,10 @@
+encoding_id,visual_unit,visual_form,mapped_field,encoding_rule,function,evidence,limitation,confidence
+E3D-001,engine assembly,3D perspective model,system identity,One rendered engine model represents the complete assembly,orientation,Creative Bloq project description,Perspective geometry is not a measured engineering drawing,high
+E3D-002,internal parts,cutaway and transparent/line rendering,component identity and relative position,Outer structure is opened or visually reduced to expose internal parts,structural explanation,Published graphic and coverage,Transparency does not encode uncertainty or material property,high
+E3D-003,component labels,leader lines and text,component name,Label connects terminology to a visible part,identification,Published graphic,Leader line is not necessarily a mechanical connection,high
+E3D-004,four-stroke cycle,numbered stages 1-4,stage order,Numbers indicate intake compression power exhaust order,sequence explanation,Author video and graphic text,Numbers do not represent quantity or magnitude,high
+E3D-005,piston movement,animated translation,mechanical motion,Vertical reciprocation illustrates piston travel,mechanism explanation,Author video,Playback speed is not engine RPM,high
+E3D-006,crankshaft,animated rotation,rotational motion,Rotation shows conversion from reciprocating motion,mechanism explanation,Author video,No measured torque or speed encoded,high
+E3D-007,camshaft and timing belt,rotating linked components,timing relationship,Coordinated movement illustrates valve timing,mechanism explanation,Author video,Exact phase angle not transcribed,medium
+E3D-008,system chapters,section headings,subsystem category,Separate chapters organize air fuel cooling electrical oil exhaust,information architecture,Author video chapters,Chapter order is not a ranking,high
+E3D-009,highlight colors,selective color accents,focus region,Color draws attention to active parts or combustion region,attention guidance,Published graphic,Do not infer quantitative values from color,medium
