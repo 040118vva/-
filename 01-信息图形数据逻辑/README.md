@@ -45,11 +45,11 @@
 
 - **编年型**：[案例015：Gear Timeline](../02-信息图形类型案例/案例015-Gear-Timeline/案例分析.md)、[案例016：La Rivista Perfetta](../02-信息图形类型案例/案例016-La-Rivista-Perfetta/案例分析.md)、[案例020：生命演化分支图](../02-信息图形类型案例/案例020-生命演化分支图/案例分析.md)
 - **层级型**：[案例014：Old World Language Families](../02-信息图形类型案例/案例014-Old-World-Language-Families/案例分析.md)
-- **编目型**：[案例007：街景建筑编目带](../02-信息图形类型案例/案例007-Sokak-Bakisi-Streetscape/案例分析.md)、[案例009：Infographic Elements](../02-信息图形类型案例/案例009-Infographic-Elements-Template/案例分析.md)、[案例013：政治转推社群网络](../02-信息图形类型案例/案例013-Quebec-Political-Twitter-Network/案例分析.md)
+- **编目型**：[案例007：街景建筑编目带](../02-信息图形类型案例/案例007-Sokak-Bakisi-Streetscape/案例分析.md)、[案例009：Infographic Elements](../02-信息图形类型案例/案例009-Infographic-Elements-Template/案例分析.md)、[案例013：政治转推社群网络](../02-信息图形类型案例/案例013-Quebec-Political-Twitter-Network/案例分析.md)、[案例008：圆形布局目的地气泡图](../02-信息图形类型案例/案例008-Average-Daily-Flights/案例分析.md)（暂定主类，空间语义待核验）
 - **字母表型**：[案例021：电路符号名称索引](../02-信息图形类型案例/案例021-Electrical-Electronic-Circuit-Symbols/案例分析.md)、[案例022：Queen ‘Strat’](../02-信息图形类型案例/案例022-Queen-Stratocaster/案例分析.md)、[案例023：A World of Tastes](../02-信息图形类型案例/案例023-A-World-of-Tastes/案例分析.md)
 - **地理图形型**：[案例004：Power Centers of the Fortune 500](../02-信息图形类型案例/案例004-Power-Centers-Fortune-500/案例分析.md)、[案例010：西班牙区域失业率地图](../02-信息图形类型案例/案例010-Spain-Regional-Unemployment-Change/案例分析.md)、[案例011：地图与排序条形双视图](../02-信息图形类型案例/案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
 
-**边界案例：** [案例008：Average Daily Flights](../02-信息图形类型案例/案例008-Average-Daily-Flights/案例分析.md) 当前暂定编目型：现有档案未提供经核验的地理坐标、距离、方向或航线关系，圆形位置不能直接解释为真实空间布局。若后续来源证明位置/连接具有空间语义，再重新评估是否改判地理图形型。
+**地理/编目边界提示：** 案例008已暂定归入编目型；现有档案未提供经核验的地理坐标、距离、方向或航线关系，圆形位置不能直接解释为真实空间布局。若后续来源证明位置/连接具有空间语义，再重新评估是否改判地理图形型。
 
 ## 与 02 的关系
 
