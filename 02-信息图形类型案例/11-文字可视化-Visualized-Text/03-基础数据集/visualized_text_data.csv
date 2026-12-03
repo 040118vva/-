@@ -1,0 +1,10 @@
+case_id,record_id,entity_or_period,text_content,value,value_type,unit,order_or_geometry,visual_attribute,source,transcription_status,confidence,notes
+VT-001,M1,Month 1,Sugar,,ordinal_level,,1,largest_type_size,Pennington Biomedical Brand Guide v2 p.55,transcribed,high,"No quantitative sugar intake measurement shown"
+VT-001,M2,Month 2,Sugar,,ordinal_level,,2,second_largest_type_size,Pennington Biomedical Brand Guide v2 p.55,transcribed,high,"Ordinal font-size level only"
+VT-001,M3,Month 3,Sugar,,ordinal_level,,3,third_largest_type_size,Pennington Biomedical Brand Guide v2 p.55,transcribed,high,"Ordinal font-size level only"
+VT-001,M4,Month 4,Sugar,,ordinal_level,,4,fourth_largest_type_size,Pennington Biomedical Brand Guide v2 p.55,transcribed,high,"Ordinal font-size level only"
+VT-001,M5,Month 5,Sugar,,ordinal_level,,5,fifth_largest_type_size,Pennington Biomedical Brand Guide v2 p.55,transcribed,high,"Ordinal font-size level only"
+VT-001,M6,Month 6,Sugar,,ordinal_level,,6,smallest_type_size,Pennington Biomedical Brand Guide v2 p.55,transcribed,high,"Ordinal font-size level only"
+VT-002,MAP-01,Chicago IL,not_transcribed,,spatial_feature,,polyline,text_along_path,Afzal et al. Fig.1 / OpenStreetMap,metadata_only,medium_high,"Individual feature names not exhaustively recovered"
+VT-002,MAP-02,Chicago IL,not_transcribed,,spatial_feature,,polygon,text_inside_region,Afzal et al. method description,method_level,medium,"Method supports polygon text fill; exact Chicago polygon inventory not transcribed"
+VT-002,MAP-03,Chicago IL,not_transcribed,,categorical,,entity_type,color_by_entity_type,Afzal et al. Fig.1 caption,metadata_only,medium_high,"Specific category labels/color pairs not individually transcribed"
