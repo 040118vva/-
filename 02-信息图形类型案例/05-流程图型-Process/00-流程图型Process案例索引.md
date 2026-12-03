@@ -8,8 +8,10 @@
 |---|---|---|---|---|
 | PRO-001 | AusVaxSafety：How AusVaxSafety works | 编年型（系统流程阶段与条件分支） | 流程图型-Process | 接种后短信回访、Yes/No分支、异常事件升级路径 |
 | PRO-002 | Phifer：Mail Room Process | 编年型（流程活动与角色交接序列） | 流程图型-Process | 四职能泳道、流程节点、判断节点、跨泳道交接 |
+| G-GC-002 | Project Steps：蛇形连续路径项目步骤信息图 | 编年型（阶段先后） | 流程图型-Process | 四阶段蛇形连续路径；完整分析保留在Gestalt案例库 |
 
 ## 案例文档
+- [G-GC-002｜Project Steps：蛇形连续路径项目步骤信息图](../05-Gestalt格式塔设计原则/02-案例库/03-良好连续律/002-Project-Steps蛇形连续路径项目步骤信息图.md)（既有交叉案例，不重复建档）
 - [PRO-001｜AusVaxSafety疫苗安全监测流程](./001-AusVaxSafety-How-the-System-Works.md)
 - [PRO-002｜Phifer邮件室流程泳道图](./002-Phifer-Mail-Room-Process.md)
 - [基础数据集](./03-基础数据集/README.md)
