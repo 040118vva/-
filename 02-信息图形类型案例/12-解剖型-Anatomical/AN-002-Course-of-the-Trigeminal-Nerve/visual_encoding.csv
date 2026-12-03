@@ -1,0 +1,9 @@
+case_id,visual_unit,visual_channel,data_field,encoding_rule,perceptual_function,evidence_status,confidence,notes
+AN-002,craniofacial anatomy base,shape and spatial position,anatomical location,Render skull and craniofacial structures in oblique side view,Provide spatial reference,visible_in_image,high,No geographic coordinate meaning
+AN-002,trigeminal ganglion,shape and position,nerve branching origin,Show ganglion near cranial base,Locate branch origin,visible_in_image,high,No quantitative value
+AN-002,ophthalmic branch V1,hue and path,branch identity,Use green path and heading,Distinguish ophthalmic division,visible_in_image,high,Color is categorical
+AN-002,maxillary branch V2,hue and path,branch identity,Use blue path and heading,Distinguish maxillary division,visible_in_image,high,Color is categorical
+AN-002,mandibular branch V3,hue and path,branch identity,Use purple path and heading,Distinguish mandibular division,visible_in_image,high,Color is categorical
+AN-002,anatomical text labels,text content,structure identity,Place anatomical terms around the drawing,Name structures,visible_in_image,high,Not all small labels transcribed
+AN-002,leader lines,line and endpoint,label-to-structure mapping,Connect each term to its anatomical target,Resolve dense structure identification,visible_in_image,high,Leader lines are not nerve pathways
+AN-002,bony foramina labels,text and spatial anchor,bony passage landmarks,Label superior orbital fissure foramen rotundum and foramen ovale,Explain branch passage landmarks,visible_in_image,high,Exact full label inventory not transcribed
