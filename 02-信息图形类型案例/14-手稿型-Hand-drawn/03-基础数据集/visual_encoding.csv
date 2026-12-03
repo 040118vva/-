@@ -1,0 +1,21 @@
+case_id,encoding_id,visual_unit,channel,source_field,mapping_rule,perceptual_task,evidence_status,confidence,limitations
+HD-001,HD001-VE-01,task_glyph,shape,task_type,distinct hand-drawn glyph for each task category,identify task category,legend_confirmed,high,exact glyph outline should be read from image
+HD-001,HD001-VE-02,email_mark,line_length,email_length,approximate line length corresponds to email length,compare email length,legend_confirmed,high,approximate not exact character count
+HD-001,HD001-VE-03,skype_mark,size,call_duration,approximate symbol dimension corresponds to call duration,compare call duration,legend_confirmed,high,no numeric scale
+HD-001,HD001-VE-04,meeting_mark,size,meeting_duration,triangle dimension corresponds to meeting duration,compare meeting duration,legend_confirmed,high,no numeric scale
+HD-001,HD001-VE-05,task_color,hue,with_whom_or_for_whom,color distinguishes relationship/collaborator category,identify task relationship,legend_confirmed,high,color names are approximate; no exact hex values
+HD-001,HD001-VE-06,mark_position,position,none,random aesthetic placement,compose abstract visual field,author_confirmed,high,explicitly not time/location/value encoding
+HD-001,HD001-VE-07,mark_rotation,orientation,none,random aesthetic rotation,create visual rhythm,author_confirmed,high,explicitly not directional or temporal encoding
+HD-001,HD001-VE-08,reverse_legend,handwritten_text,task_type_and_relationship,handwritten key explains glyph and color mappings,decode front postcard,visible_on_image,high,legend is required to interpret abstract front
+HD-001,HD001-VE-09,material_texture,stroke_texture,none,ink pencil and colored pencil marks preserve manual drawing character,recognize hand-crafted medium,MoMA_catalogue,high,texture is stylistic not a quantitative channel
+HD-002,HD002-VE-01,title,handwritten_lettering,topic,hand-lettered headline names the city issue,identify topic,visible_on_image,high,lettering style is not a data value
+HD-002,HD002-VE-02,population_chart,bar_height,annual_population,bar height maps population count,compare annual population,visible_on_image,high,only selected endpoints transcribed
+HD-002,HD002-VE-03,foreign_population_chart,bar_height_and_color,foreign_and_brazilian_population,bar series/colors distinguish population groups,compare group trends,legend_visible,medium,confirm exact stacked/overlaid interpretation against source data
+HD-002,HD002-VE-04,share_chart,line_position,foreign_resident_share,line position maps percentage by year,read trend,visible_on_image,medium,most intermediate values not transcribed
+HD-002,HD002-VE-05,nationality_module,flag_icon_and_number,nationality_count,flag/country abbreviation identifies group and number gives count,compare national groups,visible_on_image,medium,reference period should be verified
+HD-002,HD002-VE-06,survey_pies,sector_angle,answer_category_share,pie sector angle/area maps answer share,compare response composition,visible_on_image,medium,not all labels and denominators transcribed
+HD-002,HD002-VE-07,difficulty_chart,horizontal_bar_length,difficulty_category_count,bar length maps number of respondents,rank common difficulties,visible_on_image,medium,multiple responses allowed; do not sum as exclusive groups
+HD-002,HD002-VE-08,group_comparison,stacked_bar_segment,group_response_share,segment length maps response share by respondent group,compare response patterns,visible_on_image,medium,small percentages not fully transcribed
+HD-002,HD002-VE-09,arrows_and_circles,hand_drawn_contour,reading_group,hand-drawn arrows and circles separate or guide panels,follow panel sequence,visible_on_image,high,not data encoding
+HD-002,HD002-VE-10,community_illustration,pictorial_illustration,community_context,drawn people and ground motif establish social context,connect statistics to residents,visible_on_image,high,illustration is not a sample count or geographic map
+HD-002,HD002-VE-11,handwritten_labels,handwriting,question_and_category_text,handwriting labels questions and chart categories,decode chart semantics,visible_on_image,high,manual lettering is stylistic/semantic rather than numeric
