@@ -50,3 +50,10 @@ ISOTYPE不只是统一画风的扁平图标，而是借助标准化、可重复�
 - Isotype Revisited – Introduction: https://isotyperevisited.org/2012/08/introduction.php
 - Stanford Encyclopedia of Philosophy, Otto Neurath: Visual Education: https://plato.stanford.edu/entries/neurath/visual-education.html
 - Eye Magazine, Talking pictures (Isotype): https://www.eyemagazine.com/feature/article/talking-pictures1
+
+
+## 八、案例边界与Pinterest发现流程（2026-12-03补充）
+1. 真实案例的身份核验以原始出版物、馆藏目录、Isotype Revisited、University of Reading/University of Vienna等可追溯来源为准；Pinterest仅作为视觉发现和灵感检索入口，不作为作者、年代或统计单位的唯一证据。
+2. 每条Pinterest记录应保存Pin URL、Pin发布者、访问日期，并追溯其指向的原始馆藏/出版物。只有站内搜索URL而没有具体Pin ID时，状态必须标为“Pinterest Pin待核验”，不得写成“已找到/已核验Pin”。
+3. 本轮通过专业档案建立6个原始案例；当前运行环境不能读取Pinterest站内搜索结果页，因此逐案提供Pinterest检索入口，但没有伪造单条Pin链接。Pinterest发现任务仍需补充Pin级证据。
+4. 《Society and Economy》（1930）案例单位示例：图56汽车=250万机动车；图57铁路段=50,000公里；图70人物=100,000居民；图88拳头=1,000万劳动日损失；图92棺木与圆形分别编码婴儿死亡率和人均收入；图51能源图符=每年100亿千瓦时。单位必须按具体图表记录，不跨图套用。
