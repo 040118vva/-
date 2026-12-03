@@ -9,6 +9,10 @@
 - [案例入库规则](../案例入库规则.md)：全仓库案例入库和数据记录规则。
 
 ## 最新案例
+- [HD-001｜Dear Data Week 14 — A week of productivity / schedules](./14-手稿型-Hand-drawn/HD-001-Dear-Data-Week-14/案例分析.md)：01编目型；02手稿型；个人任务符号、关系颜色和背面图例。
+- [HD-002｜増える外国人市民 — 越前市外国居民增长与共生调查](./14-手稿型-Hand-drawn/HD-002-Echizen-Foreign-Residents/案例分析.md)：01编目型；02手稿型；多面板人口趋势与居民问卷图表。
+- [手稿型Hand-drawn类型定义](./14-手稿型-Hand-drawn.md)：手绘信息表达判定、视觉编码、制作流程及与相邻标签的边界。
+- [手稿型基础数据集](./14-手稿型-Hand-drawn/03-基础数据集/README.md)：案例登记、图面数据转录和视觉编码。
 - [VR-001｜Laura March — Visual Resume](./13-视觉简历-Visual-Resume/VR-001-Laura-March-Visual-Resume/案例分析.md)：01编目型；02视觉简历；使命陈述、技能、成就、个性与推荐模块。
 - [VR-002｜Nicole — Colorbox Industries Infographic Resumé](./13-视觉简历-Visual-Resume/VR-002-Nicole-Colorbox-Infographic-Resume/案例分析.md)：01编年型；02视觉简历；正面职业时间轴、背面项目—能力矩阵。
 - [视觉简历Visual-Resume类型定义](./13-视觉简历-Visual-Resume.md)：01主类判断、视觉编码、叙事模式、相邻标签边界与制作流程。
