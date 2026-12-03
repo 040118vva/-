@@ -20,3 +20,15 @@
 9. 相似律数据记录应区分形状、尺寸、颜色、方向、纹理等视觉通道；若存在多个辅助线索，需在备注中注明，避免把接近或对齐作用混记为相似性。
 
 10. 对兼具时间序列与Gestalt原则的案例，数据集应分开记录01主导数据逻辑与Gestalt辅助原则；不能因重复色彩、图形或版式而把编年型数据误判为相似律主导。
+
+
+## 良好连续律数据文件
+- [gestalt_good_continuation_case_register.csv](./gestalt_good_continuation_case_register.csv)：案例元数据、01主导逻辑、02表现标签、来源与证据状态。
+- [gestalt_good_continuation_module_inventory.csv](./gestalt_good_continuation_module_inventory.csv)：按模块记录可辨识标题、主题、局部结构、连续性证据与辅助线索。
+- [gestalt_good_continuation_visual_encoding.csv](./gestalt_good_continuation_visual_encoding.csv)：路径、箭头、环线、符号、区域和手绘图形的视觉编码记录。
+
+## 良好连续律数据补充规则
+1. 区分平滑连续路径、普通连接线、方向箭头和真实因果关系；不得把所有箭头都记为良好连续律。
+2. 记录起点、终点、路径节点、方向、连续性/中断情况和读者追踪任务。
+3. 若以多个主题模块组成整体，先判01主导数据逻辑，再按现有17项标签判断02表现类型；Gestalt原则不属于02标签。
+4. 只有图面可辨识的模块信息和视觉单元才进入基础数据；模糊文字、来源和统计口径留空。
