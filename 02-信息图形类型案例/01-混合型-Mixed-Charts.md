@@ -65,7 +65,8 @@
 
 
 ## 案例012：银行资金双时期嵌套圆泡比较
-该图以机构编目结构组织银行条目，两个时期以颜色区分并通过嵌套/叠置圆比较。混合表达记录圆面积、双期颜色、直接数值与条目网格，但主导数据逻辑判编目型。未核验图像数字和面积比例，不将转录数据视为可靠金融数据。
+该图以银行机构条目组织两期数值比较。双时期嵌套圆属于同一比较图表系统，银行名称网格仅作为条目索引；第二轮审计不再将其列为混合型辅助案例。详见案例012。
+
 
 
 ## 案例013：政治转推社群网络
@@ -80,8 +81,9 @@
 此例结合径向时间数据场、人物采访标签、辅助说明与右侧长篇正文。主导逻辑为编年型，辅助编目型；跨页版式与报道文字构成编辑型混合表达。图形概览时间与采访条目，正文补充语境。详见案例016。
 
 
-## 案例020：生命演化树—时间轴＋谱系分支复合图
-案例020将深时年代标尺、生命类群分支树、主要分类标签、重大历史事件弧线和局部生物剪影整合为一张科学信息图。混合型标签记录多种表达模块协同；01主逻辑仍判编年型，层级型为辅助。复现时应分别建立时间事件表、类群节点表和视觉编码表；无来源支持不得把枝条宽度/密度解释为物种数量或演化速率。详见[案例020](案例020-生命演化分支图/案例分析.md)。
+## 案例020：生命演化分支图
+第二轮审计移除混合型标签：时间标尺、类群分支、事件注释和生物剪影构成同一连续图形的编码层，时间轴为02主标签，层级表现型为辅助标签。详见案例020。
+
 
 
 ## 案例022：Queen ‘Strat’—产品结构、人物专题与经典型号编目
@@ -106,21 +108,20 @@
 ## 审计后案例反向索引（以矩阵为准）
 
 ### 已确认主标签案例
-- [案例004-Power-Centers-Fortune-500](案例004-Power-Centers-Fortune-500/案例分析.md)
-- [案例005-南美防御](案例005-南美防御/案例分析.md)
-- [案例009-Infographic-Elements-Template](案例009-Infographic-Elements-Template/案例分析.md)
-- [案例011-Spain-Unemployment-Change-Ranked-Bars](案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
-- [案例022-Queen-Stratocaster](案例022-Queen-Stratocaster/案例分析.md)
+- [004 Power Centers Fortune 500](004-Power-Centers-Fortune-500/案例分析.md)
+- [005 南美防御](005-南美防御/案例分析.md)
+- [009 Infographic Elements Template](009-Infographic-Elements-Template/案例分析.md)
+- [011 Spain Unemployment Change Ranked Bars](011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
+- [022 Queen Stratocaster](022-Queen-Stratocaster/案例分析.md)
 
 ### 已确认辅助标签案例
-- [案例006-Graffiti-Street-Art](案例006-Graffiti-Street-Art/案例分析.md)
-- [案例008-Average-Daily-Flights](案例008-Average-Daily-Flights/案例分析.md)
-- [案例012-World-Large-Banks-Market-Funding](案例012-World-Large-Banks-Market-Funding/案例分析.md)
-- [案例014-Old-World-Language-Families](案例014-Old-World-Language-Families/案例分析.md)
-- [案例016-La-Rivista-Perfetta](案例016-La-Rivista-Perfetta/案例分析.md)
-- [案例017-La-TV-Che-Non-Faro-Mai-Piu](案例017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
-- [案例020-生命演化分支图](案例020-生命演化分支图/案例分析.md)
-- [案例023-A-World-of-Tastes](案例023-A-World-of-Tastes/案例分析.md)
+- [006 Graffiti Street Art](006-Graffiti-Street-Art/案例分析.md)
+- [008 Average Daily Flights](008-Average-Daily-Flights/案例分析.md)
+- [014 Old World Language Families](014-Old-World-Language-Families/案例分析.md)
+- [016 La Rivista Perfetta](016-La-Rivista-Perfetta/案例分析.md)
+- [017 La TV Che Non Faro Mai Piu](017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
+- [019 地球生命演化时间轴](019-地球生命演化时间轴/案例分析.md)
+- [023 A World of Tastes](023-A-World-of-Tastes/案例分析.md)
 
 ### 候选案例（不计入已确认标签）
 - 无
