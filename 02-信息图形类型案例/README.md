@@ -4,12 +4,15 @@
 
 ## 导航
 - [00 类型标签总览](./00-类型标签总览.md)：现有17项表现标签及边界。
-- [案例索引](./案例索引.md)：案例004—024入口和审计状态。
+- [案例索引](./案例索引.md)：案例004—024及PG系列入口。
 - [案例分析模板](./案例分析模板.md)：统一案例记录结构。
 - [案例入库规则](../案例入库规则.md)：全仓库案例入库和数据记录规则。
 
 ## 最新案例
 - [案例024｜FOOD GROCERIES](./案例024-Food-Groceries-Vietnam/案例分析.md)：01编目型；02混合型主标签、比较型辅助标签；附渠道数据、受访者画像和视觉编码CSV。
+- [PG-001｜Caritas Kontaktladen日常救助预算摄影信息图](./08-图片式-Photo-graphic/PG-001-Caritas-Daily-Welfare-Budget/案例分析.md)：01编目型；02图片式-Photo-graphic；实物摆拍与预算金额结合。
+- [PG-002｜Infographics in Context：Refugees and Immigrants](./08-图片式-Photo-graphic/PG-002-Infographics-in-Context-Headscarf/案例分析.md)：01编目型；02图片式-Photo-graphic；人物肖像、服饰隐喻与民意调查比例结合。
+- [图片式Photo-graphic类型定义](./08-图片式-Photo-graphic.md)：类型判定、摄影编码、叙事与制作规则。
 - [PRO-001｜AusVaxSafety疫苗安全监测流程](./05-流程图型-Process/001-AusVaxSafety-How-the-System-Works.md)：01编年型（流程阶段/条件分支）；02流程图型-Process。
 - [PRO-002｜Phifer邮件室流程泳道图](./05-流程图型-Process/002-Phifer-Mail-Room-Process.md)：01编年型（流程活动/角色交接）；02流程图型-Process。
 
