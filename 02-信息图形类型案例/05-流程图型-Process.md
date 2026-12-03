@@ -60,3 +60,7 @@
 - [PRO-001｜AusVaxSafety疫苗安全监测流程](./05-流程图型-Process/001-AusVaxSafety-How-the-System-Works.md)
 - [PRO-002｜Phifer邮件室流程泳道图](./05-流程图型-Process/002-Phifer-Mail-Room-Process.md)
 - [案例索引与基础数据集](./05-流程图型-Process/00-流程图型Process案例索引.md)
+
+
+## 既有案例交叉引用
+- [G-GC-002｜Project Steps：蛇形连续路径项目步骤信息图](../05-Gestalt格式塔设计原则/02-案例库/03-良好连续律/002-Project-Steps蛇形连续路径项目步骤信息图.md)：既有案例已判01编年型、02流程图型-Process；四个阶段以01—04编号和连续蛇形路径组织。该案例的完整图面分析与Gestalt证据保留在良好连续律案例库，不在本目录重复建档。
