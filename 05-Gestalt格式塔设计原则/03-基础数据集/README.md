@@ -82,3 +82,13 @@
 - G-CON-002边清单以来源明确的关系类别和颜色图例为主；关系代码全称、每条边的具体起止节点，以及未分类黑色连线语义未核验时留空。
 - 来源论文说明Gigamap采用设计迭代，并整合不同类别、图形表达、媒介与混合方法；本案例逐步复现流程仍标注为分析推演，不能冒充作者公开的逐步操作流程。
 
+
+
+## 闭合律数据集
+- [gestalt_closure_case_register.csv](./gestalt_closure_case_register.csv)：闭合律案例身份、来源、01/02分类、闭合证据、证据状态和授权状态。
+- [gestalt_closure_visual_encoding.csv](./gestalt_closure_visual_encoding.csv)：闭合律案例的图形单元、视觉通道、编码规则、感知含义和读者任务。
+- [gestalt_closure_unit_inventory.csv](./gestalt_closure_unit_inventory.csv)：两例可辨识的图形/信息单元清单。
+- 两例均无可核验的数值型底层数据；本组CSV记录视觉单元与组织关系，不虚构数值、点数、坐标、色值、缺失比例或识别率。
+- G-CL-001原始作者/发布日期待核验；教材PDF中的图像说明不能替代原始发布证据。
+- G-CL-002作者归属以演示PDF资料为依据；PDF上传路径中的日期不等于原始创作日期。
+- 图片预览链接不等于图片二进制已上传，也不代表获得转载或商用许可。
