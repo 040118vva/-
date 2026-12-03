@@ -69,13 +69,13 @@
 ## 审计后案例反向索引（以矩阵为准）
 
 ### 已确认主标签案例
-- [案例006：Graffiti-Street-Art](案例00006-Graffiti-Street-Art/案例分析.md)
-- [案例015：Gear-Timeline](案例0015-Gear-Timeline/案例分析.md)
-- [案例016：La-Rivista-Perfetta](案例0016-La-Rivista-Perfetta/案例分析.md)
-- [案例017：La-TV-Che-Non-Faro-Mai-Piu](案例0017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
-- [案例018：Evolution-Emerging](案例0018-Evolution-Emerging/案例分析.md)
-- [案例019：地球生命演化时间轴](案例0019-地球生命演化时间轴/案例分析.md)
-- [案例020：生命演化分支图](案例0020-生命演化分支图/案例分析.md)
+- [案例006-Graffiti-Street-Art](案例006-Graffiti-Street-Art/案例分析.md)
+- [案例015-Gear-Timeline](案例015-Gear-Timeline/案例分析.md)
+- [案例016-La-Rivista-Perfetta](案例016-La-Rivista-Perfetta/案例分析.md)
+- [案例017-La-TV-Che-Non-Faro-Mai-Piu](案例017-La-TV-Che-Non-Faro-Mai-Piu/案例分析.md)
+- [案例018-Evolution-Emerging](案例018-Evolution-Emerging/案例分析.md)
+- [案例019-地球生命演化时间轴](案例019-地球生命演化时间轴/案例分析.md)
+- [案例020-生命演化分支图](案例020-生命演化分支图/案例分析.md)
 
 ### 已确认辅助标签案例
 - 无
