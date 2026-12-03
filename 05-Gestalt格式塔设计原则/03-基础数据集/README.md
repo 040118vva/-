@@ -92,3 +92,14 @@
 - G-CL-001原始作者/发布日期待核验；教材PDF中的图像说明不能替代原始发布证据。
 - G-CL-002作者归属以演示PDF资料为依据；PDF上传路径中的日期不等于原始创作日期。
 - 图片预览链接不等于图片二进制已上传，也不代表获得转载或商用许可。
+
+
+
+## 对称律数据集
+- [gestalt_symmetry_case_register.csv](./gestalt_symmetry_case_register.csv)：对称律案例身份、01/02分类、作者/平台、来源、数据源、对称证据和授权状态。
+- [gestalt_symmetry_visual_encoding.csv](./gestalt_symmetry_visual_encoding.csv)：对称律案例的视觉单元、字段、视觉通道、编码规则、感知含义与读者任务。
+- [gestalt_symmetry_unit_inventory.csv](./gestalt_symmetry_unit_inventory.csv)：两例可辨识的图形、轴线、标签和图表单元。
+- G-SYM-001为教学示意图，无数值型数据；只记录三角形、轴线、轮廓和对照标签，不虚构几何参数。
+- G-SYM-002使用UN World Population Prospects 2017（Medium Variant）；本次只转录可观察的视觉结构，不从像素反推人口数值，也不把2017数据版本称为最新预测。
+- 对称结构只表示可比较的对应关系，不代表两侧数值相等；数据差异必须保留。
+- G-SYM-001作者/首发日期与许可状态待核验；G-SYM-002的OWID自制可视化按CC BY署名，底层第三方数据另行遵循来源许可。
