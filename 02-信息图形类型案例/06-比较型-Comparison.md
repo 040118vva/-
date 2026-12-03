@@ -7,6 +7,7 @@
 - [案例010-Spain-Regional-Unemployment-Change](../案例010-Spain-Regional-Unemployment-Change/案例分析.md)
 - [案例011-Spain-Unemployment-Change-Ranked-Bars](../案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
 - [案例012-World-Large-Banks-Market-Funding](../案例012-World-Large-Banks-Market-Funding/案例分析.md)
+- [G-CF-001：Tipologia 2 / Tipologia 4室内空间关系图](../05-Gestalt格式塔设计原则/02-案例库/04-共同命运律/001-Tipologia-2-4室内空间关系图.md)：上下两组复用同一双视图版式，对照两种室内空间组织方案。
 
 ## 案例图分析记录
 - 案例/来源：待补充
