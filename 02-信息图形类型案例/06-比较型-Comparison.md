@@ -4,9 +4,9 @@
 以对象、时期、地点或方案差异/相似为阅读任务；方法待图例归纳。
 
 ## 案例依据
-- [案例010-Spain-Regional-Unemployment-Change](../案例010-Spain-Regional-Unemployment-Change/案例分析.md)
-- [案例011-Spain-Unemployment-Change-Ranked-Bars](../案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
-- [案例012-World-Large-Banks-Market-Funding](../案例012-World-Large-Banks-Market-Funding/案例分析.md)
+- [案例010-Spain-Regional-Unemployment-Change](案例010-Spain-Regional-Unemployment-Change/案例分析.md)
+- [案例011-Spain-Unemployment-Change-Ranked-Bars](案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
+- [案例012-World-Large-Banks-Market-Funding](案例012-World-Large-Banks-Market-Funding/案例分析.md)
 
 ## 案例图分析记录
 - 案例/来源：待补充
