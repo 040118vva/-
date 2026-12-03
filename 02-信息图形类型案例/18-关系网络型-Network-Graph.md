@@ -38,10 +38,10 @@
 ## 审计后案例反向索引（以矩阵为准）
 
 ### 已确认主标签案例
-- [案例013-Quebec-Political-Twitter-Network](案例013-Quebec-Political-Twitter-Network/案例分析.md)
+- [013 Quebec Political Twitter Network](013-Quebec-Political-Twitter-Network/案例分析.md)
 
 ### 已确认辅助标签案例
-- 无
+- [006 Graffiti Street Art](006-Graffiti-Street-Art/案例分析.md)
 
 ### 候选案例（不计入已确认标签）
 - 无
