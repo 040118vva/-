@@ -4,9 +4,9 @@
 以地点、地标或空间定位为主要入口；与01地理逻辑相关但不等同。
 
 ## 案例依据
-- [案例004-Power-Centers-Fortune-500](../案例004-Power-Centers-Fortune-500/案例分析.md)
-- [案例005-南美防御](../案例005-南美防御/案例分析.md)
-- [案例010-Spain-Regional-Unemployment-Change](../案例010-Spain-Regional-Unemployment-Change/案例分析.md)
+- [案例004-Power-Centers-Fortune-500](案例004-Power-Centers-Fortune-500/案例分析.md)
+- [案例005-南美防御](案例005-南美防御/案例分析.md)
+- [案例010-Spain-Regional-Unemployment-Change](案例010-Spain-Regional-Unemployment-Change/案例分析.md)
 
 ## 案例图分析记录
 - 案例/来源：待补充
