@@ -9,6 +9,10 @@
 - [案例入库规则](../案例入库规则.md)：全仓库案例入库和数据记录规则。
 
 ## 最新案例
+- [VT-001｜Pennington Biomedical：Sugar Reduction六个月减糖文字可视化海报](./11-文字可视化-Visualized-Text/VT-001-Pennington-Sugar-Reduction/案例分析.md)：01编年型；02文字可视化-Visualized-Text；字号递减表达定性趋势。
+- [VT-002｜Chicago Typographic Map](./11-文字可视化-Visualized-Text/VT-002-Chicago-Typographic-Map/案例分析.md)：01地理图形型；02文字可视化-Visualized-Text；文字沿真实地理路径/区域构成地图。
+- [文字可视化Visualized-Text类型定义](./11-文字可视化-Visualized-Text.md)：字体属性编码、文字构形、空间化、与词云/文字列表的边界。
+- [文字可视化基础数据集](./11-文字可视化-Visualized-Text/03-基础数据集/README.md)：跨案例登记、数据转录和视觉编码。
 - [SC-001｜One World Trade Center：全球摩天大楼高度排序图](./10-单一图表型-Single-Chart/SC-001-One-World-Trade-Center/案例分析.md)：01编目型；02单一图表型，单一高度排序柱形/轮廓图。
 - [SC-002｜Essential Nutrients in Coffee：咖啡营养成分饼图信息图](./10-单一图表型-Single-Chart/SC-002-Essential-Nutrients-in-Coffee/案例分析.md)：01编目型；02单一图表型，饼图＋主题性装饰。
 - [单一图表型Single-Chart类型定义](./10-单一图表型-Single-Chart.md)：类型边界、视觉编码、叙事与制作规范。

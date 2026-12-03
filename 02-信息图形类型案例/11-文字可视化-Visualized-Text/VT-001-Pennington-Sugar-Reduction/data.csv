@@ -1,0 +1,7 @@
+case_id,period_order,period_label,text_content,relative_type_size,relative_size_rank,trend_direction,measurement_value,measurement_unit,transcription_status,confidence,notes
+VT-001,1,Month 1,Sugar,largest,6,decreasing_over_time,,,transcribed_from_official_brand_guide,high,"No sugar quantity or measured value shown"
+VT-001,2,Month 2,Sugar,second_largest,5,decreasing_over_time,,,transcribed_from_official_brand_guide,high,"Relative type-size rank only; not a proportional quantity"
+VT-001,3,Month 3,Sugar,third_largest,4,decreasing_over_time,,,transcribed_from_official_brand_guide,high,"Relative type-size rank only; not a proportional quantity"
+VT-001,4,Month 4,Sugar,fourth_largest,3,decreasing_over_time,,,transcribed_from_official_brand_guide,high,"Relative type-size rank only; not a proportional quantity"
+VT-001,5,Month 5,Sugar,fifth_largest,2,decreasing_over_time,,,transcribed_from_official_brand_guide,high,"Relative type-size rank only; not a proportional quantity"
+VT-001,6,Month 6,Sugar,smallest,1,decreasing_over_time,,,transcribed_from_official_brand_guide,high,"Relative type-size rank only; not a proportional quantity"

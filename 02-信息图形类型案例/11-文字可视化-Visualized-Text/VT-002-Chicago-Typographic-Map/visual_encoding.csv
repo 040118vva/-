@@ -1,0 +1,8 @@
+case_id,visual_unit,visual_channel,data_field,encoding_rule,perceptual_function,evidence_status,confidence,notes
+VT-002,geographic text labels,semantic text,feature name,Use geographic entity names as the visible text,Identify spatial objects,described_in_paper,high,Individual label inventory not transcribed
+VT-002,text along paths,position and orientation,polyline geometry,Place and orient text along the underlying path,Render linear geographic features as text,described_in_paper,high,Text position follows real spatial geometry
+VT-002,text inside regions,position and spatial fill,polygon geometry,Fill polygonal areas with text labels,Render area features as text,described_in_paper,high,Do not interpret text density as population density
+VT-002,text color,hue,entity type,Use color to distinguish entity types,Separate feature categories,described_in_figure_caption,high,Palette reference attributed to Axis Maps
+VT-002,font size,typographic scale,optional thematic variable or layer hierarchy,Assign font size by layer or user-defined visual attribute,Control prominence or encode a documented variable,method_capability,medium,Do not assert a numeric variable is encoded in Chicago Fig.1 without legend
+VT-002,font weight,typographic weight,optional thematic variable or layer hierarchy,Assign font weight to distinguish classes or values when defined,Create hierarchy or additional encoding,method_capability,medium,Not confirmed as a specific Fig.1 variable
+VT-002,geographic position,2D spatial position,OSM geometry,Preserve location and topology from vector geographic data,Support spatial navigation and map recognition,described_in_paper,high,Map shape is geographically grounded

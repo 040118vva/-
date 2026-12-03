@@ -1,0 +1,5 @@
+case_id,record_id,place,feature_geometry,text_role,visual_role,data_source,source_evidence,transcription_status,confidence,notes
+VT-002,MAP-01,Chicago IL,polyline,geographic labels,Text follows paths to construct linear map features,OpenStreetMap,figure_1_caption,described_in_paper,high,"Individual Chicago road labels not fully transcribed"
+VT-002,MAP-02,Chicago IL,polygon,geographic labels,Text fills polygonal regions to construct area features,OpenStreetMap,method_description,described_in_paper,medium_high,"Polygon fill is part of the proposed method; exact polygon inventory in Fig.1 not transcribed"
+VT-002,MAP-03,Chicago IL,not_shown,entity type,Color distinguishes entity types,OpenStreetMap plus Axis Maps palette reference,figure_1_caption,described_in_paper,high,"Specific class-to-color legend for each visible Chicago feature not separately transcribed"
+VT-002,MAP-04,Chicago IL,not_shown,individual feature names,Text label content,OpenStreetMap,figure_1_and_method,not_transcribed,low,"No invented street/park list; source map snapshot date not stated"

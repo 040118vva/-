@@ -1,0 +1,10 @@
+case_id,visual_unit,visual_channel,data_field,encoding_rule,perceptual_function,evidence_status,confidence,notes
+VT-001,repeated word,text content,tracked concept,Repeat Sugar at each month,Maintain a stable semantic referent,described_in_source,high,No numerical value
+VT-001,type size,typographic scale,ordered reduction,Decrease size from Month 1 to Month 6,Encode qualitative/ordinal trend,described_in_source,high,Not a calibrated quantitative scale
+VT-001,vertical position,spatial position,time period,Stack months from top to bottom,Create temporal sequence,described_in_source,high,Not a proportional time axis
+VT-001,month labels,text labels,time period,Pair each month with a word instance,Make temporal order explicit,described_in_source,high,Direct labels
+VT-002,geographic text labels,semantic text,feature identity,Use geographic names as map marks,Identify places and features,described_in_paper,high,Individual labels not fully transcribed
+VT-002,text path alignment,position and orientation,polyline geometry,Place text along geographic paths,Construct line features from text,described_in_paper,high,Spatially grounded
+VT-002,polygon text fill,spatial fill,polygon geometry,Fill geographic regions with text,Construct area features from text,method_capability,medium,Exact Fig.1 polygon inventory not confirmed
+VT-002,text hue,hue,entity type,Color distinguishes entity types,Separate geographic feature classes,described_in_figure_caption,high,Axis Maps palette reference
+VT-002,font parameters,typographic attributes,optional thematic variables,Map size/weight/color to user-defined fields when documented,Encode extra thematic information,method_capability,medium,Do not infer unshown Chicago variables
