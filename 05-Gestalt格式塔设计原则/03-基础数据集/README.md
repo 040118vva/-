@@ -64,3 +64,15 @@
 - [gestalt_common_region_visual_encoding.csv](./gestalt_common_region_visual_encoding.csv)：边界、背景、容器、内部元素及区域间隔的视觉编码。
 - 对来源图像无法直接访问的案例，CSV明确记录“待复核”，不虚构边框、颜色、数量、坐标或内容。
 - UX界面示例不强制套用01五类与02标签；若不是信息图作品，记录“不适用”。
+
+- [gestalt_connectedness_case_register.csv](./gestalt_connectedness_case_register.csv)：连接律案例元数据与证据边界。
+- [gestalt_connectedness_node_inventory.csv](./gestalt_connectedness_node_inventory.csv)：可辨识节点/领域的有限转录。
+- [gestalt_connectedness_edge_inventory.csv](./gestalt_connectedness_edge_inventory.csv)：图面可见关系带的有限观察记录；未核验边端点和语义留空。
+- [gestalt_connectedness_visual_encoding.csv](./gestalt_connectedness_visual_encoding.csv)：连接律案例视觉单元、通道与编码规则。
+
+## G-CON-001 数据记录说明
+- 本例依据用户上传的静态低分辨率图像建立观察数据，不是完整的原始研究数据集。
+- 五个宏观领域标签可直接转录；概念节点仅录入当前可辨识的部分文本，低置信度字段标注待核验。
+- 关系带的存在、连续形态和颜色差异可观察；起止节点、关系语义、方向性、因果性及颜色图例均未核验。
+- 不从节点大小推断权重，不把静态色带写成真实流动，不把交叠自动解释为关系汇合。
+- 图像二进制未上传仓库，作者、出处与许可状态未核验。

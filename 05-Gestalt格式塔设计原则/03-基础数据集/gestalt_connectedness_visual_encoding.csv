@@ -1,0 +1,7 @@
+case_id,visual_unit,field,visual_channel,visible_form,encoding_rule,perceptual_meaning,reader_task,evidence_status,confidence,notes
+G-CON-001,宏观领域标签,领域名称,Text;Position;Typography,五个大写领域名称分布在画布外围,以外围位置和文字标注划分宏观议题领域,建立五领域的整体认知框架,定位某因素所属的宏观领域,直接图面观察,high,不代表五个领域之间互斥
+G-CON-001,概念节点,因素名称,Text;Position;Contour,小型不规则轮廓/局部节点内放置短文本,以独立节点承载离散系统因素,识别系统中的因素条目,读取节点标签并建立概念理解,直接观察；部分文字待核验,medium,不推断节点面积编码权重
+G-CON-001,关系带,节点/领域关系,Continuous shape;Width;Transparency;Color,多条宽幅半透明彩色带穿越画面并形成连续连接,用连续视觉载体将分散元素直接连接,把远距离元素理解为有关联的系统组成部分,沿色带追踪关联,连接形态直接观察；关系语义待核验,medium,不自动解释为因果/流向/共同运动
+G-CON-001,关系带颜色,关系组别（未知）,Hue;Transparency,蓝绿/红粉/紫/浅蓝等低饱和色带,以颜色区分视觉上不同的带状关系组（语义未知）,帮助区分重叠的连接载体,识别不同带状路径,颜色差异直接观察；图例语义待核验,low,不映射到五领域或关系类别
+G-CON-001,局部节点团簇,概念子组（未知）,Proximity;Local contour;Background,节点局部聚集并伴随不规则浅色区域,用接近与局部区域辅助识别子组,形成局部主题聚集感,在局部节点间切换阅读,直接观察；子组语义待核验,low,辅助原则不是主导连接证据
+G-CON-001,画布背景,信息承载底板,Background;Value;Negative space,浅灰背景与大面积留白,降低背景竞争并突出彩色关系带,增强主关系网络的显著性,在复杂连接结构中辨认前景关系,直接图面观察,high,不记录未经校准的精确色值
