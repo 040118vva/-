@@ -1,0 +1,10 @@
+case_id,encoding_id,visual_unit,channel,source_field,mapping_rule,perceptual_task,evidence_status,confidence,limitations
+HD-001,HD001-VE-01,task_glyph,shape,task_type,distinct hand-drawn glyph for each task category,identify task category,legend_confirmed,high,exact glyph outline should be read from image
+HD-001,HD001-VE-02,email_mark,line_length,email_length,approximate line length corresponds to email length,compare email length,legend_confirmed,high,approximate not exact character count
+HD-001,HD001-VE-03,skype_mark,size,call_duration,approximate symbol dimension corresponds to call duration,compare call duration,legend_confirmed,high,no numeric scale
+HD-001,HD001-VE-04,meeting_mark,size,meeting_duration,triangle dimension corresponds to meeting duration,compare meeting duration,legend_confirmed,high,no numeric scale
+HD-001,HD001-VE-05,task_color,hue,with_whom_or_for_whom,color distinguishes relationship/collaborator category,identify task relationship,legend_confirmed,high,color names are approximate; no exact hex values
+HD-001,HD001-VE-06,mark_position,position,none,random aesthetic placement,compose abstract visual field,author_confirmed,high,explicitly not time/location/value encoding
+HD-001,HD001-VE-07,mark_rotation,orientation,none,random aesthetic rotation,create visual rhythm,author_confirmed,high,explicitly not directional or temporal encoding
+HD-001,HD001-VE-08,reverse_legend,handwritten_text,task_type_and_relationship,handwritten key explains glyph and color mappings,decode front postcard,visible_on_image,high,legend is required to interpret abstract front
+HD-001,HD001-VE-09,material_texture,stroke_texture,none,ink pencil and colored pencil marks preserve manual drawing character,recognize hand-crafted medium,MoMA_catalogue,high,texture is stylistic not a quantitative channel
