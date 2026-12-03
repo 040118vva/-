@@ -1,0 +1,18 @@
+encoding_id,visual_unit,visual_form,mapped_field,encoding_rule,function,evidence,limitation,confidence
+E3D-001,engine assembly,3D perspective model,system identity,One rendered engine model represents the complete assembly,orientation,Creative Bloq project description,Perspective geometry is not a measured engineering drawing,high
+E3D-002,internal parts,cutaway and transparent/line rendering,component identity and relative position,Outer structure is opened or visually reduced to expose internal parts,structural explanation,Published graphic and coverage,Transparency does not encode uncertainty or material property,high
+E3D-003,component labels,leader lines and text,component name,Label connects terminology to a visible part,identification,Published graphic,Leader line is not necessarily a mechanical connection,high
+E3D-004,four-stroke cycle,numbered stages 1-4,stage order,Numbers indicate intake compression power exhaust order,sequence explanation,Author video and graphic text,Numbers do not represent quantity or magnitude,high
+E3D-005,piston movement,animated translation,mechanical motion,Vertical reciprocation illustrates piston travel,mechanism explanation,Author video,Playback speed is not engine RPM,high
+E3D-006,crankshaft,animated rotation,rotational motion,Rotation shows conversion from reciprocating motion,mechanism explanation,Author video,No measured torque or speed encoded,high
+E3D-007,camshaft and timing belt,rotating linked components,timing relationship,Coordinated movement illustrates valve timing,mechanism explanation,Author video,Exact phase angle not transcribed,medium
+E3D-008,system chapters,section headings,subsystem category,Separate chapters organize air fuel cooling electrical oil exhaust,information architecture,Author video chapters,Chapter order is not a ranking,high
+E3D-009,highlight colors,selective color accents,focus region,Color draws attention to active parts or combustion region,attention guidance,Published graphic,Do not infer quantitative values from color,medium
+T3D-001,globe,3D sphere,geographic coordinates,World geography is rendered on a rotatable sphere,global spatial frame,Creative Bloq description,Globe radius is not a data variable,high
+T3D-002,coastlines and borders,thin geographic outlines,country and region location,Outlines provide spatial reference,orientation,secondary screenshot,Boundary detail and vintage not verified,medium
+T3D-003,trade dots,point/particle marks,trade value,Each dot represents USD 1 billion,quantitative encoding,Creative Bloq description,Aggregation rounding and point placement rules unknown,high
+T3D-004,trade arcs,curved spatial paths,origin-destination flow,Curved links connect trade locations,flow direction and relation,Creative Bloq description,Exact direction and path geometry require original interactive view,medium
+T3D-005,category colors,color-coded dots/paths,goods category,Distinct colors distinguish product groups,category identification,Creative Bloq and secondary legend screenshot,Exact color-to-category mapping not fully transcribed,medium
+T3D-006,globe rotation,interactive camera rotation,viewpoint,User rotates globe to inspect regions,spatial exploration,Creative Bloq description,Camera movement is not temporal data,high
+T3D-007,country selection,click/select interaction,country filter,Selecting a country reveals its imports and exports,query and comparison,Creative Bloq description,Selection does not imply ranking,high
+T3D-008,point density,spatial clustering,trade concentration,Clusters reveal visually dense routes,pattern discovery,Deduced from visible point distribution,Density is not an exact aggregate without full data rules,medium
