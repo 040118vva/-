@@ -7,6 +7,12 @@
 - [gestalt_proximity_visual_encoding.csv](./gestalt_proximity_visual_encoding.csv)：接近律案例的视觉单元、字段、视觉通道、编码规则、感知含义与读者任务。
 - [gestalt_similarity_case_register.csv](./gestalt_similarity_case_register.csv)：相似律案例元数据、来源、作者、平台、证据状态和许可状态。
 - [gestalt_similarity_visual_encoding.csv](./gestalt_similarity_visual_encoding.csv)：相似律案例的视觉单元、视觉通道、编码规则、感知含义与读者任务。
+- [gestalt_good_continuation_case_register.csv](./gestalt_good_continuation_case_register.csv)：良好连续律案例元数据、01/02分类、来源与证据状态。
+- [gestalt_good_continuation_module_inventory.csv](./gestalt_good_continuation_module_inventory.csv)：良好连续律案例的模块结构与路径证据。
+- [gestalt_good_continuation_visual_encoding.csv](./gestalt_good_continuation_visual_encoding.csv)：良好连续律案例的路径、节点、符号和视觉通道。
+- [gestalt_common_fate_case_register.csv](./gestalt_common_fate_case_register.csv)：共同命运律案例登记及分类/证据边界。
+- [gestalt_common_fate_module_inventory.csv](./gestalt_common_fate_module_inventory.csv)：共同命运律案例的模块、视图和关系线索。
+- [gestalt_common_fate_visual_encoding.csv](./gestalt_common_fate_visual_encoding.csv)：共同命运律案例的视觉单元、方向/连接线索和证据置信度。
 
 ## 数据规则
 1. 一列只存一个字段；一个单元格只存一个值。多个标签可用分号分隔，但不得把多个实体拼成一个单元格。
@@ -18,14 +24,10 @@
 7. 抽象构成案例若无真实量化数据，不得虚构数字数据集；应记录可辨识的图形单元和关系字段。
 8. 新案例增加时，保持稳定的case_id，并同步更新案例索引与对应CSV。
 9. 相似律数据记录应区分形状、尺寸、颜色、方向、纹理等视觉通道；若存在多个辅助线索，需在备注中注明，避免把接近或对齐作用混记为相似性。
-
 10. 对兼具时间序列与Gestalt原则的案例，数据集应分开记录01主导数据逻辑与Gestalt辅助原则；不能因重复色彩、图形或版式而把编年型数据误判为相似律主导。
-
-
-## 良好连续律数据文件
-- [gestalt_good_continuation_case_register.csv](./gestalt_good_continuation_case_register.csv)：案例元数据、01主导逻辑、02表现标签、来源与证据状态。
-- [gestalt_good_continuation_module_inventory.csv](./gestalt_good_continuation_module_inventory.csv)：按模块记录可辨识标题、主题、局部结构、连续性证据与辅助线索。
-- [gestalt_good_continuation_visual_encoding.csv](./gestalt_good_continuation_visual_encoding.csv)：路径、箭头、环线、符号、区域和手绘图形的视觉编码记录。
+11. 共同命运律案例须记录共同变化/运动对象、方向、节奏、动态证据或静态方向暗示；无箭头、无运动对象时降低置信度。
+12. 连接线只证明图面存在连接，不自动证明共同运动、因果、流向或路径功能；良好连续律、连接律和共同命运律应分开编码。
+13. 对空间关系示意图，区分空间位置/邻接、关系边和可能的通行路径；没有比例尺时不得推断真实尺寸或空间测量值。
 
 ## 良好连续律数据补充规则
 1. 区分平滑连续路径、普通连接线、方向箭头和真实因果关系；不得把所有箭头都记为良好连续律。
@@ -33,11 +35,16 @@
 3. 若以多个主题模块组成整体，先判01主导数据逻辑，再按现有17项标签判断02表现类型；Gestalt原则不属于02标签。
 4. 只有图面可辨识的模块信息和视觉单元才进入基础数据；模糊文字、来源和统计口径留空。
 
-
-
 ## G-GC-002 数据记录说明
 - G-GC-002是四阶段项目步骤模板，新增记录位于三份良好连续律CSV中。
 - 该图的连续路径没有箭头；阶段顺序由01—04编号与模块布局共同表达。
 - 四个红色圆形是重复的阶段锚点，不是已知的数值气泡；不录入面积数值或精确色值。
 - “Lorem ipsum”属于占位正文，不转录为项目真实内容。
 - 01编年型判断基于明确的阶段先后推进，而不是仅凭数字编号；02主标签为流程图型（Process）。
+
+## G-CF-001 数据记录说明
+- 本案例建立登记表、模块清单和视觉编码表三份CSV。
+- 左侧圆形节点和右侧平面房间区域分别记录；黑色虚线与深红色路径分开记录。
+- 红色路径无明确箭头或运动对象，共同命运仅作为待验证的静态方向暗示；连接律/良好连续律证据更直接。
+- 房间大小、圆形大小、颜色深浅、房间实际面积、比例、路径功能与方向均未核验，不得补造。
+- 01地理图形型仅指室内空间关系/邻接的空间逻辑应用，不代表地理地图或真实测绘图。
