@@ -49,7 +49,7 @@
 - **字母表型**：[案例021：电路符号名称索引](../02-信息图形类型案例/案例021-Electrical-Electronic-Circuit-Symbols/案例分析.md)、[案例022：Queen ‘Strat’](../02-信息图形类型案例/案例022-Queen-Stratocaster/案例分析.md)、[案例023：A World of Tastes](../02-信息图形类型案例/案例023-A-World-of-Tastes/案例分析.md)
 - **地理图形型**：[案例004：Power Centers of the Fortune 500](../02-信息图形类型案例/案例004-Power-Centers-Fortune-500/案例分析.md)、[案例010：西班牙区域失业率地图](../02-信息图形类型案例/案例010-Spain-Regional-Unemployment-Change/案例分析.md)、[案例011：地图与排序条形双视图](../02-信息图形类型案例/案例011-Spain-Unemployment-Change-Ranked-Bars/案例分析.md)
 
-**边界待核案例：** [案例008：Average Daily Flights](../02-信息图形类型案例/案例008-Average-Daily-Flights/案例分析.md) 使用圆形目的地布局。不能仅凭圆形构图判为地理图形型；必须核实位置、方向、距离或连接是否表达真实空间关系。若仅为条目排列，应重新考虑编目型。
+**边界案例：** [案例008：Average Daily Flights](../02-信息图形类型案例/案例008-Average-Daily-Flights/案例分析.md) 当前暂定编目型：现有档案未提供经核验的地理坐标、距离、方向或航线关系，圆形位置不能直接解释为真实空间布局。若后续来源证明位置/连接具有空间语义，再重新评估是否改判地理图形型。
 
 ## 与 02 的关系
 
