@@ -1,0 +1,5 @@
+case_id,edge_id,source_node_id,target_node_id,edge_label,relation_semantics,directionality,visual_form,color_observation,transcription_status,confidence,notes
+G-CON-001,E-OBS-01,,,,未核验,未核验,宽幅连续色带,蓝绿色,图面可见但端点待复核,low,只记录存在连接带；不补造起点终点及关系语义
+G-CON-001,E-OBS-02,,,,未核验,未核验,宽幅连续色带,红粉色,图面可见但端点待复核,low,只记录存在连接带；不补造起点终点及关系语义
+G-CON-001,E-OBS-03,,,,未核验,未核验,宽幅连续色带,紫色,图面可见但端点待复核,low,只记录存在连接带；不补造起点终点及关系语义
+G-CON-001,E-OBS-04,,,,未核验,未核验,宽幅连续色带,浅蓝色,图面可见但端点待复核,low,只记录存在连接带；不补造起点终点及关系语义
