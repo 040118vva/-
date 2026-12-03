@@ -1,0 +1,4 @@
+case_id,module_id,module_title,typology,view_type,visible_labels,layout_position,dominant_local_structure,common_region_evidence,other_visual_cues,evidence_status,notes
+G-CR-001,M01,产品卡片容器,产品/内容卡片,卡片式容器,待图像复核,待图像复核,共同容器包围单个内容实体（候选描述）,共同边界/底色为候选线索,接近律/相似律可能辅助,Pin页面不可访问；候选待复核,不记录卡片数/具体元素/色值/尺寸
+G-CR-002,M01,Pinterest看板区域,内容看板,产品界面区域,看板内容条目（文章未列举具体字段）,产品界面；具体位置待复核,看板区域承载同一主题内容集合,文章文字称Pinterest通过看板划分内容区域,留白/相似性可能辅助；图像细节未核验,来源文字描述支持,不推断具体卡片数量或容器样式
+G-CR-003,M01,Codility工具区域,应用工具面板,产品界面区域,具体面板标签待截图复核,应用界面；具体位置待复核,多个工具区域构成应用导航/功能分区,文章称共同区域帮助组织工具区域并支持导航,标题/留白/边界可能共同作用；具体控件待复核,文章图注与正文支持,不推断面板数、布局坐标或颜色
