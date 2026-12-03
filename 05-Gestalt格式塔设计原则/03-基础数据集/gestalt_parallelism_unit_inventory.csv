@@ -1,0 +1,13 @@
+case_id,unit_id,unit_type,unit_label,observable_attributes,relationship_or_role,evidence_status,notes
+G-PAR-001,U01,title,Gestalt design principles,文章章节主题与图像主题,识别平行律教学情境,来源文字说明,"文章标题页为Gestalt design principles"
+G-PAR-001,U02,graphic_group,horizontal_parallel_group,青绿色条形沿水平方向延伸,构成水平平行组,图面观察,"不记录精确条形数"
+G-PAR-001,U03,graphic_group,vertical_parallel_group,青绿色条形沿垂直方向延伸,构成垂直平行组,图面观察,"不记录精确条形数"
+G-PAR-001,U04,graphic_group,oblique_parallel_groups,青绿色条形沿斜向延伸,构成斜向平行组,图面观察,"不测量角度"
+G-PAR-001,U05,background,light_blue_background,浅蓝色画面底色,提供图底对比,图面观察,"色值未测量"
+G-PAR-001,U06,credit,Lyssna_brand_mark,底部中央品牌标识,标记发布品牌,图面观察,"不推断个人作者"
+G-PAR-002,U01,graphic_group,horizontal_or_near_horizontal_bars,具有水平或近水平长轴的条形,构成一个方向组,图面观察,"精确方向未测量"
+G-PAR-002,U02,graphic_group,oblique_parallel_bars,具有共同斜向长轴的条形,构成斜向平行组,图面观察,"不测量角度"
+G-PAR-002,U03,graphic_group,vertical_parallel_bars,具有垂直长轴的条形,构成垂直平行组,图面观察,"精确数量不作为数据字段"
+G-PAR-002,U04,bar_color,orange_bars,橙色条形,作为颜色变体与其他条形共同展示,图面观察,"不记录色值"
+G-PAR-002,U05,bar_color,purple_bars,紫色条形,作为颜色变体与其他条形共同展示,图面观察,"不记录色值"
+G-PAR-002,U06,background,light_background,浅色背景,提供图底对比,图面观察,"不记录色值"
