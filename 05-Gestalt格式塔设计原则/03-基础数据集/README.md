@@ -56,3 +56,11 @@
 - 右侧控件列出可切换指标：Life Expectancy、Births per Women、Child Survival %、GDP per Capita；国家名称可切换显示。
 - 当前截图只提供单帧视觉证据；不得从单帧推断国家运动方向、速度或同步性。共同命运证据需跨帧播放核验。
 - 不从气泡像素反推精确国家数值；国家—年份原始数据表需从可核验来源另行获取。
+
+
+## 共同区域律数据集
+- [gestalt_common_region_case_register.csv](./gestalt_common_region_case_register.csv)：共同区域律案例元数据、出处、证据状态及授权状态。
+- [gestalt_common_region_module_inventory.csv](./gestalt_common_region_module_inventory.csv)：案例中的容器、卡片、看板和面板模块。
+- [gestalt_common_region_visual_encoding.csv](./gestalt_common_region_visual_encoding.csv)：边界、背景、容器、内部元素及区域间隔的视觉编码。
+- 对来源图像无法直接访问的案例，CSV明确记录“待复核”，不虚构边框、颜色、数量、坐标或内容。
+- UX界面示例不强制套用01五类与02标签；若不是信息图作品，记录“不适用”。
