@@ -8,7 +8,7 @@ SC-001,BLD-06,Shanghai World Financial Center,492,m,6,completion_year,2008,Empor
 SC-001,BLD-07,International Commerce Centre,484,m,7,completion_year,2010,Emporis as credited in Visme guide,transcribed_from_guide,medium_high,source_value,"Height and completion year as transcribed from guide p.23"
 SC-001,BLD-08,Petronas Towers,452,m,8,completion_year,1998,Emporis as credited in Visme guide,transcribed_from_guide,medium_high,source_value,"Height and completion year as transcribed from guide p.23"
 SC-002,NUT-01,Vitamin B3,2,%,1,,,,NHSDC conference slide p.42,transcribed_from_conference_slide,medium,source_value,"Denominator not shown"
-SC-002,NUT-02,Manganese & Potassium,3,%,2,,,,NHSDC conference slide p.42,transcribed_from_conference_slide,medium,source_value,"Label spelling should be verified against original artwork; denominator not shown"
+SC-002,NUT-02,Maganese & Potassium,3,%,2,,,,NHSDC conference slide p.42,transcribed_from_conference_slide,medium,source_value,"Label spelling should be verified against original artwork; denominator not shown"
 SC-002,NUT-03,Vitamin B5,6,%,3,,,,NHSDC conference slide p.42,transcribed_from_conference_slide,medium,source_value,"Denominator not shown"
 SC-002,NUT-04,Riboflavin,6,%,4,,,,NHSDC conference slide p.42,transcribed_from_conference_slide,medium,source_value,"Denominator not shown"
 SC-002,NUT-05,Unlabeled remainder,83,%,5,,,,derived_from_displayed_values,derived_from_displayed_values,medium,derived,"100-(2+3+6+6); unnamed in original graphic; not an asserted nutrient category"
