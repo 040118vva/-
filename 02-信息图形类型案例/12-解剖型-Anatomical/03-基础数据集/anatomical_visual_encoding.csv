@@ -1,0 +1,13 @@
+case_id,visual_unit,visual_channel,data_field,encoding_rule,perceptual_function,evidence_status,confidence,notes
+AN-001,liver model,3D shape and spatial position,organ anatomy,Render three-dimensional liver,Show spatial anatomy,visible_in_image,high,No metric scale
+AN-001,decomposition schematic,ordered hierarchy,anatomical level,Whole liver to hemilivers sectors and segments,Explain structural hierarchy,visible_in_image,high,Not a temporal process
+AN-001,segment surfaces,hue,segment identity,Use distinct segment colors,Distinguish regions,legend_visible,high,No quantity mapping
+AN-001,segment numbers,text identifiers,segment identity,Label segments 1 2 3 4a 4b 5 6 7 8,Identify segments,visible_in_image,high,Not ranking
+AN-001,vascular and biliary tubes,hue and tubular form,system identity,Use separate colors for hepatic veins portal veins hepatic arteries and biliary system,Distinguish anatomical systems,legend_visible,high,No flow values
+AN-002,craniofacial base,shape and spatial position,anatomical location,Render oblique skull and facial structures,Provide spatial reference,visible_in_image,high,Not geographic
+AN-002,trigeminal ganglion,shape and position,branch origin,Locate ganglion at cranial base,Anchor branch structure,visible_in_image,high,No quantitative value
+AN-002,V1 ophthalmic,hue and path,branch identity,Use green path and heading,Distinguish V1,visible_in_image,high,Categorical
+AN-002,V2 maxillary,hue and path,branch identity,Use blue path and heading,Distinguish V2,visible_in_image,high,Categorical
+AN-002,V3 mandibular,hue and path,branch identity,Use purple path and heading,Distinguish V3,visible_in_image,high,Categorical
+AN-002,anatomical labels,text content,structure identity,Place terminology around anatomy,Name structures,visible_in_image,high,Some small labels not transcribed
+AN-002,leader lines,line and endpoint,label-to-structure mapping,Connect label to target structure,Resolve local identification,visible_in_image,high,Not nerve pathways

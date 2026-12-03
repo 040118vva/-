@@ -1,0 +1,10 @@
+case_id,record_id,parent_id,structure_name,structure_group,branch_or_level,visible_color_or_code,source_evidence,transcription_status,confidence,notes
+AN-002,ROOT-01,,Trigeminal nerve,cranial_nerve,main_nerve,,,visible_structure,medium,"Parent structure; image label focuses on branches"
+AN-002,GAN-01,ROOT-01,Trigeminal ganglion,ganglion,ganglion,,,visible_label,high,"Visible label"
+AN-002,V1,GAN-01,Ophthalmic,nerve_branch,V1,green,large_branch_heading,visible_label,high,"Color observed from image"
+AN-002,V2,GAN-01,Maxillary,nerve_branch,V2,blue,large_branch_heading,visible_label,high,"Color observed from image"
+AN-002,V3,GAN-01,Mandibular,nerve_branch,V3,purple,large_branch_heading,visible_label,high,"Color observed from image"
+AN-002,FOR-01,,Superior orbital fissure,bony_landmark,foramen_or_fissure,,,visible_label,high,"Visible label"
+AN-002,FOR-02,,Foramen rotundum,bony_landmark,foramen_or_fissure,,,visible_label,high,"Visible label"
+AN-002,FOR-03,,Foramen ovale,bony_landmark,foramen_or_fissure,,,visible_label,high,"Visible label"
+AN-002,OTHER-01,,Other small anatomical labels,unresolved,not_transcribed,,,not_fully_transcribed,low,"Do not invent unreadable labels"

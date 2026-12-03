@@ -1,0 +1,10 @@
+case_id,visual_unit,visual_channel,data_field,encoding_rule,perceptual_function,evidence_status,confidence,notes
+AN-001,liver model,3D shape and spatial position,organ anatomy,Render a three-dimensional liver model,Show organ form and internal spatial relations,visible_in_image,high,No metric scale
+AN-001,left decomposition schematic,ordered hierarchy,anatomical level,Show whole liver then hemilivers sectors and segments,Explain whole-to-part decomposition,visible_in_image,high,Structural hierarchy not a time process
+AN-001,liver segment surfaces,hue,segment identity,Assign distinct colors to segment regions,Distinguish adjacent segments,coded_by_legend,high,Colors do not encode volume or function
+AN-001,segment labels,text identifiers,segment identity,Label segments 1 2 3 4a 4b 5 6 7 8,Identify anatomical segments,visible_in_image,high,Numbers are names not ranks
+AN-001,hepatic veins,tube color and form,vascular system type,Use cyan colored vessel forms,Identify hepatic venous structures,legend_confirmed,high,No flow direction data
+AN-001,portal veins,tube color and form,vascular system type,Use violet colored vessel forms,Identify portal venous structures,legend_confirmed,high,No flow direction data
+AN-001,hepatic arteries,tube color and form,vascular system type,Use red colored vessel forms,Identify arterial structures,legend_confirmed,high,No flow direction data
+AN-001,biliary ducts,tube color and form,biliary system type,Use green colored duct forms,Identify biliary structures,legend_confirmed,high,No flow direction data
+AN-001,views and segments movie controls,interface icon,interaction affordance,Show view and segment movie controls,Signal additional views or animation,visible_in_image,medium,Actual interaction behavior not verified
