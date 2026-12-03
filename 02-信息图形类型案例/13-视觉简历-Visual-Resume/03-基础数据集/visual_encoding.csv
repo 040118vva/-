@@ -1,0 +1,15 @@
+case_id,encoding_id,visual_unit,channel,source_field,mapping_rule,perceptual_task,evidence_status,confidence,limitations
+VR-001,VE001-01,mission_statement,semantic_text,professional_positioning,opening statement frames candidate identity,identify positioning,source_confirmed,high,full text not transcribed
+VR-001,VE001-02,skills_module,graphic_form,skills,graphics represent skills,scan capability profile,source_confirmed,medium,exact chart type and values unknown
+VR-001,VE001-03,accomplishments_module,graphic_form,accomplishments,graphics represent achievements,identify evidence of impact,source_confirmed,medium,exact metrics and chart type unknown
+VR-001,VE001-04,personality_module,graphic_form,personality,graphics represent personal traits,understand profile,source_confirmed,medium,exact attributes and scale unknown
+VR-001,VE001-05,references_module,semantic_group,references,reference content grouped as a module,assess credibility cues,source_confirmed,medium,exact entries and visual treatment unknown
+VR-001,VE001-06,long_page,spatial_sequence,section_order,vertical scrolling supports sequential browsing,follow modular narrative,source_confirmed,medium,exact module coordinates unavailable
+VR-002,VE002-01,career_timeline,horizontal_position,year,chronological placement along horizontal axis,scan career progression,visible_on_image,high,spacing not proven proportional to duration
+VR-002,VE002-02,career_timeline,hue,employer,different hue for each employer,distinguish employers,source_confirmed,high,color does not encode performance
+VR-002,VE002-03,career_timeline,color_tint,role_within_employer,shades of same employer color distinguish roles,read position changes within employer,source_confirmed,high,do not infer seniority unless labels establish it
+VR-002,VE002-04,industry_overview,hue_and_icon,industry_group,distinct colored icon/band per industry,scan industry coverage,visible_on_image,medium,industry colors are categorical not quantitative
+VR-002,VE002-05,project_matrix,row,project,one row per project,locate project record,visible_on_image,medium,some project labels not transcribed
+VR-002,VE002-06,project_matrix,column,competency_category,columns organize project attributes,compare cross-project coverage,visible_on_image,medium,column labels not fully readable
+VR-002,VE002-07,project_matrix,dot_presence,project_category_link,dot marks presence of association,find project-category matches,visible_on_image,medium,binary presence only; no intensity or score
+VR-002,VE002-08,front_back,document_side,summary_vs_detail,front gives career overview and back gives project matrix,move from overview to detail,source_confirmed,high,front/back order inferred from page instructions
