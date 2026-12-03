@@ -8,7 +8,7 @@ G-CF-001,房间名称标签,空间实体名称,Typography;Text;Position,房间�
 G-CF-001,Typologia 2/4上下分组,类型比较,Position;Layout;Repetition,上下两组均采用左关系图右平面图的相同版式,重复双视图结构使两种类型可进行对应比较,形成跨组比较框架,比较两种Typologia的空间组织差异,图面可见,high,图中未给出具体比较维度说明
 G-CF-001,红粉色节点色阶,节点视觉区分,Color;Value;Contrast,圆形节点使用深红/玫红/浅粉等不同色调,通过色调差异区分视觉节点,增加节点辨识和画面层次,辨识节点差异,图面可见,medium,无图例；不赋予房间功能、等级或数值含义
 G-CF-002,国家气泡,国家实体,Position;Size;Color;Time,散点图中的每个圆形对应一个国家并随年份更新,国家作为持续对象；X/Y位置映射两个指标；尺寸映射人口；颜色映射区域；时间帧更新状态,在多变量空间比较国家发展状态并观察跨年变化,追踪国家位置及其随年份的变化,图面直接观察；跨帧变化待核验,high,不从单帧估算国家指标或人口；气泡遮挡可能影响比较
-G-CF-002,X轴,GDP per Capita,Position;Scale,水平轴标注GDP per Capita ($1,000s)，图下注明坐标轴为log scales,人均GDP映射到水平位置且采用对数刻度,比较国家人均GDP相对位置,读取水平位置和刻度,图面直接观察,high,单位与原始统计口径需由Gapminder数据源核验
+G-CF-002,X轴,GDP per Capita,Position;Scale,"水平轴标注GDP per Capita ($1,000s)，图下注明坐标轴为log scales",人均GDP映射到水平位置且采用对数刻度,比较国家人均GDP相对位置,读取水平位置和刻度,图面直接观察,high,单位与原始统计口径需由Gapminder数据源核验
 G-CF-002,Y轴,Life Expectancy,Position;Scale,垂直轴标注Life Expectancy，图下注明坐标轴为log scales,预期寿命映射到垂直位置且采用对数刻度,比较国家预期寿命相对位置,读取垂直位置和刻度,图面直接观察,high,轴的对数刻度需在复现中保留并说明
 G-CF-002,气泡大小,Population,Size;Area,图下注明Circle size = population,气泡大小/面积编码人口规模,比较人口规模量级,比较气泡视觉大小,图面直接观察,high,不从像素大小反推精确人口；须明确采用面积映射
 G-CF-002,气泡颜色,Region,Color;Hue,底部图例以不同色彩标示七个区域类别,颜色映射区域分类,识别区域成员并比较区域内外分布,读取颜色与区域图例,图面直接观察,high,颜色不是发展等级或共同运动方向的直接编码
