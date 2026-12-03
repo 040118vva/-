@@ -1,0 +1,7 @@
+encoding_id,visual_unit,channel,encoding_rule,perceptual_function,data_mapping,evidence_status,confidence
+PG002-VE01,profile_portrait,photographic_subject,large side-profile portrait of a woman wearing a black headscarf,anchors the issue in a human and cultural context,subject context for religious clothing debate,image_and_author_page_observed,high
+PG002-VE02,headscarf_coloured_bands,color_and_shape,blue red yellow and light-green bands arranged along the front edge of the headscarf,creates a chart-like segmented visual object and category differentiation,visual categories; do not infer exact quantitative area mapping,image_observed,medium
+PG002-VE03,percentage_labels,numeral,white percentage values placed around the portrait,provides precise quantitative values,38 42.5 46 66 percent,image_and_CJR_description,high
+PG002-VE04,occupation_captions,typography_and_proximity,small white captions adjacent to percentage labels,anchors each value to an occupation and attitude statement,home carers teachers educators nurses doctors judges,image_and_author_page,high
+PG002-VE05,neutral_grey_background,photographic_environment,flat grey background with generous negative space,improves separation and readability,composition only,image_observed,high
+PG002-VE06,headline_and_topic,typography,Interest #4 Refugees and immigrants,frames the series item within a broader Danish social-issue list,topic framing,author_page_and_image,high
