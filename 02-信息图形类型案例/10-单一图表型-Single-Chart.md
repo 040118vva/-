@@ -4,7 +4,7 @@
 一个主要图表承担主体表达；边界待图例归纳。
 
 ## 案例依据
-- [案例010-Spain-Regional-Unemployment-Change](../案例010-Spain-Regional-Unemployment-Change/案例分析.md)
+- [案例010-Spain-Regional-Unemployment-Change](案例010-Spain-Regional-Unemployment-Change/案例分析.md)
 
 ## 案例图分析记录
 - 案例/来源：待补充
