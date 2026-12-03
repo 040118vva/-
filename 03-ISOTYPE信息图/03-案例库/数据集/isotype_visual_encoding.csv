@@ -1,8 +1,17 @@
-case_id,element_id,data_field,visual_variable,visual_form,meaning,evidence_status,confidence
-ISO-CASE-0001,car_unit,vehicle_stock,count,repeated same-size car pictograms,2.5 million vehicles per car,source_verified,high
-ISO-CASE-0002,rail_unit,railway_length,count,repeated segment pictograms,50000 kilometres per segment,source_verified,high
-ISO-CASE-0003,population_unit,population,count,repeated human pictograms,100000 inhabitants per figure,source_verified,high
-ISO-CASE-0004,loss_unit,workdays_lost,count,repeated fist pictograms,10 million workdays lost per fist,source_verified,high
-ISO-CASE-0005,mortality_unit,infant_mortality,count,coffin pictogram,one death before age one per ten births,source_verified,high
-ISO-CASE-0005,income_unit,annual_income,quantity_or_scale,circle pictogram,100 marks annual income per inhabitant in 1929,source_verified,high
-ISO-CASE-0006,energy_unit,annual_energy_use,count,coal brick oil can hydro spiral/lightning,10 billion kWh per year per pictogram,source_verified,high
+case_id,dimension,data_field,visual_variable,visual_form,meaning,reader_task,evidence_status
+ISO-CASE-0001,time,vehicle_stock,count,repeated identical car pictograms,2.5 million vehicles per car,compare 1914 1920 1928,archive_verified
+ISO-CASE-0001,region,vehicle_stock,group_position,USA vs rest-of-world sections,geographic share comparison,compare regional share,archive_verified
+ISO-CASE-0002,time,locomotive_development,sequence,locomotive silhouettes at milestone years,technology change from 1825 to 1926,read technological chronology,archive_verified
+ISO-CASE-0002,region,railway_mileage,count_and_group,repeated rail segments grouped by region,50000 kilometres per segment,compare regional infrastructure scale,archive_verified
+ISO-CASE-0002,geography,railway_network,spatial_position,world map and transcontinental routes,locate network expansion,connect data with geography,archive_verified
+ISO-CASE-0003,time,urban_extent,small_multiple_maps,three maps for historical periods,compare urban form over time,trace spatial expansion and contraction,archive_verified
+ISO-CASE-0003,population,population,count,repeated human figures,100000 inhabitants per figure,compare population by period,archive_verified
+ISO-CASE-0003,feature,urban_infrastructure,color_and_line,legend-coded walls aqueducts railways streets squares water,distinguish feature classes,read urban structure,archive_verified
+ISO-CASE-0004,country_year,lost_workdays,count,repeated red fist pictograms,10 million lost workdays per fist,compare country-year magnitude,archive_verified
+ISO-CASE-0004,category,political_strikes,text_label,political-strike annotation,subtype distinction,identify a special strike category,archive_verified
+ISO-CASE-0005,mortality,infant_deaths,icon_count,red coffin pictograms,one death in first year per ten births,compare infant mortality rates,archive_verified
+ISO-CASE-0005,income,annual_income,circle_count,black circles,100 marks per inhabitant in 1929,compare annual income,archive_verified
+ISO-CASE-0005,comparison,country_order,ranked_sequence,countries ordered by income gradient,juxtapose mortality and income,inspect association without inferring causation,archive_verified
+ISO-CASE-0006,energy_type,energy_source,shape_and_color,coal brick oil can hydro spiral with lightning,distinguish coal oil hydroelectricity,identify energy category,archive_verified
+ISO-CASE-0006,energy_use,annual_energy_use,count,repeated energy pictograms,10 billion kWh per year per pictogram,compare energy quantities by type,archive_verified
+ISO-CASE-0006,resource_potential,unused_hydropower,distinct_symbol,blue wave,unused hydroelectric potential,distinguish current use from potential,archive_verified
