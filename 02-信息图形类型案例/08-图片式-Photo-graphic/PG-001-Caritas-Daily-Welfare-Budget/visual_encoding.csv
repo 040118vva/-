@@ -3,5 +3,5 @@ PG001-VE01,shopping_cart_photograph,photographic_subject,large central photograp
 PG001-VE02,individual_goods,photographic_object,recognizable physical goods arranged inside trolley,provides concrete indexical references for budget categories,qualitative category cues; no exact amount mapping confirmed,image_observed,medium
 PG001-VE03,euro_amounts,numeral_and_position,white euro values arranged in a vertical column at right,communicates monetary values and suggests itemized budget information,visible values in data.csv; mapping unresolved,image_observed,medium
 PG001-VE04,title_and_caption,typography,white German title and explanatory paragraph in lower-right area,frames the policy and social context,minimum-income support context,source_and_image_observed,high
-PG001-VE05,grey_concrete_background,photographic_environment,low-chroma rough wall and ground,creates contrast and suppresses background competition,composition only; not data, image_observed,medium
+PG001-VE05,grey_concrete_background,photographic_environment,low-chroma rough wall and ground,creates contrast and suppresses background competition,composition_only_not_data,image_observed,medium
 PG001-VE06,partial_human_figure,photographic_subject,cropped body at left edge,connects the trolley to a human-scale everyday scene,not identified as a beneficiary or survey subject,image_observed,medium
