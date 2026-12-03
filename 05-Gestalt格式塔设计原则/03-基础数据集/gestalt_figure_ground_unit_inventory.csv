@@ -1,0 +1,10 @@
+case_id,unit_id,unit_name,unit_role,spatial_relation,visual_evidence,semantic_status,quantitative_data_status,notes
+G-FG-001,FG001-U01,重点地理区域,Figure,位于地图视觉焦点,主体明度/色彩与背景不同,目标区域,无可转录量化值,"具体地理属性需以原图/数据源核验"
+G-FG-001,FG001-U02,周边地理背景,Ground,环绕主体区域,低对比度承托主体,空间上下文,无可转录量化值,""
+G-FG-001,FG001-U03,水域,Ground/context,与陆地相邻,蓝色填充,水域类别,无可转录量化值,""
+G-FG-001,FG001-U04,城市点位与标签,Figure detail,分布于主体内部,点符号与文字细节,地名标记,未转录数值,"不从图像推断完整城市清单"
+G-FG-001,FG001-U05,河流与边界线,Figure detail/boundary,穿越或界定主体区域,线宽/样式变化,地理线性要素,无可转录量化值,""
+G-FG-002,FG002-U01,伊比利亚半岛,Figure,位于地图中央,浅绿色主体色块与明确轮廓,地理区域,无可转录量化值,""
+G-FG-002,FG002-U02,周边国家与水域,Ground,围绕主体,低对比浅色背景,地理上下文,无可转录量化值,""
+G-FG-002,FG002-U03,羽化边缘,Figure-ground transition,沿主体轮廓外缘,蓝白渐变光晕,视觉过渡效果,无可转录量化值,"不可当作地理不确定性或真实缓冲区"
+G-FG-002,FG002-U04,主体外轮廓,Boundary,闭合地理形状,可辨认边界,空间边界,无可转录量化值,"具体精度未知"
