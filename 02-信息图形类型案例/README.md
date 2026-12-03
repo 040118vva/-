@@ -10,6 +10,8 @@
 
 ## 最新案例
 - [案例024｜FOOD GROCERIES](./案例024-Food-Groceries-Vietnam/案例分析.md)：01编目型；02混合型主标签、比较型辅助标签；附渠道数据、受访者画像和视觉编码CSV。
+- [PRO-001｜AusVaxSafety疫苗安全监测流程](./05-流程图型-Process/001-AusVaxSafety-How-the-System-Works.md)：01编年型（流程阶段/条件分支）；02流程图型-Process。
+- [PRO-002｜Phifer邮件室流程泳道图](./05-流程图型-Process/002-Phifer-Mail-Room-Process.md)：01编年型（流程活动/角色交接）；02流程图型-Process。
 
 ## 目录原则
 - 01五类主导数据逻辑是唯一基础分类；02标签用于描述表现形式。
