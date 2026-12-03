@@ -1,0 +1,6 @@
+record_id,channel_label_original,channel_name_normalized,share_percent,rank,metric_name,denominator,unit,year,transcription_status,evidence_status,confidence,source,notes
+1,CO.OPMART SUPERMARKET,Co.opmart,24,1,respondents_visiting_modern_trade_channel,unknown,percent,unknown,visible_label,visible_transcription,high,user_uploaded_image,"右侧主图标签清晰可辨；题目口径/分母待原始报告核验"
+2,WINMART SUPERMARKET,WinMart,16,2,respondents_visiting_modern_trade_channel,unknown,percent,unknown,visible_label,visible_transcription,high,user_uploaded_image,"右侧主图标签清晰可辨；题目口径/分母待原始报告核验"
+3,BACH HOA XANH, Bach Hoa Xanh,15,3,respondents_visiting_modern_trade_channel,unknown,percent,unknown,visible_label,visible_transcription,high,user_uploaded_image,"右侧主图标签清晰可辨；题目口径/分母待原始报告核验"
+4,WINMART+ / BNS,WinMart+ / BNS,10,4,respondents_visiting_modern_trade_channel,unknown,percent,unknown,visible_label,visible_transcription,medium,user_uploaded_image,"图面文字略小，缩写及标签组合需高清原图核对"
+5,BIG C SUPERMARKET,Big C,9,5,respondents_visiting_modern_trade_channel,unknown,percent,unknown,visible_label,visible_transcription,high,user_uploaded_image,"右侧主图标签清晰可辨；题目口径/分母待原始报告核验"
