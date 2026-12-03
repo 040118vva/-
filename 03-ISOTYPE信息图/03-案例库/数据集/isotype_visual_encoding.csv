@@ -1,0 +1,8 @@
+case_id,element_id,data_field,visual_variable,visual_form,meaning,evidence_status,confidence
+ISO-CASE-0001,car_unit,vehicle_stock,count,repeated same-size car pictograms,2.5 million vehicles per car,source_verified,high
+ISO-CASE-0002,rail_unit,railway_length,count,repeated segment pictograms,50000 kilometres per segment,source_verified,high
+ISO-CASE-0003,population_unit,population,count,repeated human pictograms,100000 inhabitants per figure,source_verified,high
+ISO-CASE-0004,loss_unit,workdays_lost,count,repeated fist pictograms,10 million workdays lost per fist,source_verified,high
+ISO-CASE-0005,mortality_unit,infant_mortality,count,coffin pictogram,one death before age one per ten births,source_verified,high
+ISO-CASE-0005,income_unit,annual_income,quantity_or_scale,circle pictogram,100 marks annual income per inhabitant in 1929,source_verified,high
+ISO-CASE-0006,energy_unit,annual_energy_use,count,coal brick oil can hydro spiral/lightning,10 billion kWh per year per pictogram,source_verified,high
