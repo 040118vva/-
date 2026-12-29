@@ -1,6 +1,8 @@
 # 最终完成稿
 
-## 交付\n\n[交付文件核验清单](./交付文件核验清单.csv)记录PNG、PDF、可编辑源文件与最新DOCX原件的实际状态。
+## 交付
+
+[交付文件核验清单](./交付文件核验清单.csv)记录PNG、PDF、可编辑源文件与最新DOCX原件的实际状态。
 - 最终效果图PNG：[`6ecfccce-add0-4d2c-b7bc-1b543ff101bd.png`](./6ecfccce-add0-4d2c-b7bc-1b543ff101bd.png)。
 - 可编辑装配源文件（SVG/AI/Figma等）：目前尚未收到。
 - PNG文件本体已从GitHub回读：1054×1492 px，2,433,589 bytes，8-bit RGB；PNG未包含pHYs分辨率块，无法从文件确认DPI。
