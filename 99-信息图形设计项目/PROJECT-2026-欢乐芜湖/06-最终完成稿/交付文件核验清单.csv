@@ -1,0 +1,6 @@
+deliverable_id,deliverable,required_format,repository_path,status,verified_metadata_or_reason,next_action
+DEL-001,最终展示图,PNG,"99-信息图形设计项目/PROJECT-2026-欢乐芜湖/06-最终完成稿/6ecfccce-add0-4d2c-b7bc-1b543ff101bd.png",已回读核验,"1054×1492 px；2,433,589 bytes；8-bit RGB；blob SHA e0686f7452e6417aca071d60a51f40e22e95cecc；未嵌入pHYs/DPI未知",如课程模板要求补充导出日期/软件/色彩配置
+DEL-002,打印/提交版,PDF,待提供/未生成,未完成,"当前没有可编辑工程或本地PNG文件副本可供可信转换；未生成伪PDF",用户提供原始PNG或工程文件后生成并回读
+DEL-003,可编辑矢量源文件,SVG/AI,待提供,未收到,"现有低保真SVG仅为结构线框，不是最终成品的可编辑源文件",提供实际设计工程或原始矢量文件
+DEL-004,可编辑排版工程,Figma/其他工程文件,待提供,未收到,"当前仓库未发现最终装配工程文件",提供实际工程导出/共享文件
+DEL-005,最新报告原件,DOCX,"02-数据集与逻辑定稿/原始资料/欢乐芜湖·19处景点游客量排名报告(3).docx",未入库,"17,240 bytes与SHA-256已登记，但DOCX二进制未写入GitHub",提供可归档的二进制上传入口/文件
