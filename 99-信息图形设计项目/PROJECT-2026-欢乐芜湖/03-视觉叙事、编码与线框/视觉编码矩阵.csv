@@ -1,0 +1,13 @@
+field,semantic_role,graphic_element,visual_variable,reader_interpretation,rule_or_risk
+rank,ordered identifier,number badge,ordinal sequence,locates one item in the ranking,18 and 19 are tied by value; numbering distinguishes items only
+attraction_name,nominal label,text label,typography,identifies the place,use the report spelling and verify official naming
+total_disclosed_10k_persons,ratio-scale quantity,numeric label and TOP10 bar,position/length on common baseline plus direct number,compares disclosed cumulative attendance,bar length must use common zero baseline and same scale
+play_category,nominal category,category legend or grouped summary,consistent symbol or grayscale pattern,compares type composition,do not encode with unexplained decorative color
+district,nominal category,summary table or annotated grouping,group membership,shows administrative grouping,illustrative background is not a geographic map
+spring_festival_10k_persons,holiday attribute,optional appendix table,numeric text,shows disclosed Spring Festival component,not the primary time axis
+may_day_10k_persons,holiday attribute,optional appendix table,numeric text,shows disclosed May Day component,not the primary time axis
+national_day_10k_persons,holiday attribute,optional appendix table,numeric text,shows disclosed National Day component,not the primary time axis
+model_form,recognition and atmosphere,miniature building/landscape,shape and texture,helps identify each place,not a quantitative variable
+platform_height,layout metaphor,stepped platform,spatial height,creates descending visual rhythm,not attendance magnitude unless an explicit validated mapping is supplied
+scene_position,layout organization,model placement,position,organizes reading path,not longitude/latitude or actual spatial relationship
+missing_status,data qualification,footnote or em dash,explicit text/symbol,signals not disclosed,never convert missing to zero
